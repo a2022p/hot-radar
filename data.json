@@ -1,357 +1,330 @@
 {
-  "generated_at": "2026-12-04T09:47:09+08:00",
+  "generated_at": "2026-12-05T16:49:56+08:00",
   "digest": "今天共收录 20 条热点，详情见下方卡片。",
   "items": [
     {
       "source": "v2ex",
-      "title": "非对称加密可能已经不安全，感觉 BTC 归零已经进入倒计时了",
-      "url": "https://www.v2ex.com/t/1261913",
-      "heat": "44 回复",
-      "extra": "信息安全",
-      "summary": "非对称加密可能已经不安全，感觉 BTC 归零已经进入倒计时了",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "title": "现在的重置不与自然重置冲突了吗？ 我刚刚好像又重置了",
+      "url": "https://www.v2ex.com/t/1262356",
+      "heat": "13 回复",
+      "extra": "OpenAI",
+      "summary": "现在的重置不与自然重置冲突了吗？ 我刚刚好像又重置了",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "v2ex",
-      "title": "大家会焦虑磁盘写入量吗",
-      "url": "https://www.v2ex.com/t/1261855",
-      "heat": "45 回复",
-      "extra": "程序员",
-      "summary": "大家会焦虑磁盘写入量吗",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "title": "ai 编程这么牛了,感觉 ORM 可以不要了",
+      "url": "https://www.v2ex.com/t/1262305",
+      "heat": "15 回复",
+      "extra": "🤖Vibe Coding",
+      "summary": "ai 编程这么牛了,感觉 ORM 可以不要了",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "v2ex",
-      "title": "到了 30 多岁，是否都对这些爱情故事免疫了",
-      "url": "https://www.v2ex.com/t/1261795",
-      "heat": "46 回复",
-      "extra": "生活",
-      "summary": "到了 30 多岁，是否都对这些爱情故事免疫了",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "多年经验开发的面后感：现在开发在外行人眼里真的那么不值钱了吗？",
-      "url": "https://www.v2ex.com/t/1261947",
-      "heat": "51 回复",
-      "extra": "职场话题",
-      "summary": "多年经验开发的面后感：现在开发在外行人眼里真的那么不值钱了吗？",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "做人不能没有原则！iOS 锁屏小组件 & Mac 动态壁纸（送 50 枚永久码）",
-      "url": "https://www.v2ex.com/t/1261821",
-      "heat": "55 回复",
+      "title": "用纯 SwiftUI Canvas 给家里画了一本离线 2.5D 收纳手帐「纸上小屋 / TinyNook」（无账号、端侧 Vision 抠图、首周 $2.99 买断，评论抽送 15 个永久解锁码）",
+      "url": "https://www.v2ex.com/t/1262387",
+      "heat": "15 回复",
       "extra": "分享创造",
-      "summary": "做人不能没有原则！iOS 锁屏小组件 & Mac 动态壁纸（送 50 枚永久码）",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "summary": "用纯 SwiftUI Canvas 给家里画了一本离线 2.5D 收纳手帐「纸上小屋 / TinyNook」（无账号、端侧 Vision 抠图、首周 $2.99 买断，评论抽送 15 个永久解锁码）",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "v2ex",
-      "title": "去年末借给表哥 1 万，说的是周转一个月后还，结果隔一段时间还 1，2 千，还了一年，结果到年末最后一次还，我一算还少还 500，这种情况要怎么办，还要吗？",
-      "url": "https://www.v2ex.com/t/1261796",
-      "heat": "82 回复",
-      "extra": "生活",
-      "summary": "去年末借给表哥 1 万，说的是周转一个月后还，结果隔一段时间还 1，2 千，还了一年，结果到年末最后一次还，我一算还少还 500，这种情况要怎么办，还要吗？",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "title": "Gemini 4 Neon 项目实战体验",
+      "url": "https://www.v2ex.com/t/1262249",
+      "heat": "18 回复",
+      "extra": "程序员",
+      "summary": "Gemini 4 Neon 项目实战体验",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "v2ex",
-      "title": "现在失业人数这么多，有没有想法大家失业的组建个团队，去碰瓷点中大型项目吗？",
-      "url": "https://www.v2ex.com/t/1261828",
-      "heat": "103 回复",
-      "extra": "创业组队",
-      "summary": "现在失业人数这么多，有没有想法大家失业的组建个团队，去碰瓷点中大型项目吗？",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "title": "大佬们，你们用的是什么信用卡来订阅 AI 的？",
+      "url": "https://www.v2ex.com/t/1262273",
+      "heat": "19 回复",
+      "extra": "🤖Vibe Coding",
+      "summary": "大佬们，你们用的是什么信用卡来订阅 AI 的？",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "v2ex",
-      "title": "给孩子买的衣服，可能是狗穿过的...",
-      "url": "https://www.v2ex.com/t/1261793",
-      "heat": "104 回复",
-      "extra": "生活",
-      "summary": "给孩子买的衣服，可能是狗穿过的...",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "title": "Claude ultra 被封了，Codex 和反重力哪个更能平替啊",
+      "url": "https://www.v2ex.com/t/1262254",
+      "heat": "19 回复",
+      "extra": "程序员",
+      "summary": "Claude ultra 被封了，Codex 和反重力哪个更能平替啊",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "v2ex",
-      "title": "还有未来吗？",
-      "url": "https://www.v2ex.com/t/1261839",
-      "heat": "115 回复",
-      "extra": "职场话题",
-      "summary": "还有未来吗？",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "title": "哪种 windows 触屏电脑支持从 iso 安装系统？",
+      "url": "https://www.v2ex.com/t/1262337",
+      "heat": "19 回复",
+      "extra": "程序员",
+      "summary": "哪种 windows 触屏电脑支持从 iso 安装系统？",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "一觉醒来，掉到 4.4+了。",
+      "url": "https://www.v2ex.com/t/1262327",
+      "heat": "20 回复",
+      "extra": "Bitcoin",
+      "summary": "一觉醒来，掉到 4.4+了。",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "大家在 PC 端的语音输入法用的哪个?",
+      "url": "https://www.v2ex.com/t/1262345",
+      "heat": "20 回复",
+      "extra": "问与答",
+      "summary": "大家在 PC 端的语音输入法用的哪个?",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "这是被封了吗？You can find the next step in the Anthropic Verification Portal:",
+      "url": "https://www.v2ex.com/t/1262332",
+      "heat": "25 回复",
+      "extra": "Claude",
+      "summary": "这是被封了吗？You can find the next step in the Anthropic Verification Portal:",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
-      "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
-      "heat": "144 points",
-      "extra": "51 comments",
-      "summary": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "heat": "180 points",
+      "extra": "26 comments",
+      "summary": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Launching S3 Wormhole",
-      "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
-      "heat": "159 points",
-      "extra": "45 comments",
-      "summary": "Launching S3 Wormhole",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
-      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-      "heat": "165 points",
-      "extra": "99 comments",
-      "summary": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
       "heat": "184 points",
-      "extra": "43 comments",
-      "summary": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "extra": "109 comments",
+      "summary": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "hackernews",
-      "title": "All software sucks (2007)",
-      "url": "https://harmful.cat-v.org/software/",
-      "heat": "185 points",
-      "extra": "214 comments",
-      "summary": "All software sucks (2007)",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "title": "The spectrum between coding and vibe coding",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "heat": "191 points",
+      "extra": "112 comments",
+      "summary": "The spectrum between coding and vibe coding",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
-      "url": "https://playground.archlang.uk/",
-      "heat": "186 points",
-      "extra": "57 comments",
-      "summary": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+      "heat": "215 points",
+      "extra": "139 comments",
+      "summary": "Our next chapter: Thunderbird Technologies Corporation",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "hackernews",
-      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
-      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
-      "heat": "214 points",
-      "extra": "138 comments",
-      "summary": "macOS 27.3: New \"Accessibility\" Permission Warning",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "heat": "241 points",
+      "extra": "97 comments",
+      "summary": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "heat": "302 points",
-      "extra": "48 comments",
-      "summary": "Post-quantum key exchange in Tailscale v1.106",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "heat": "248 points",
+      "extra": "73 comments",
+      "summary": "Rare books destroyed in truck crash, upending Oakland man's future",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Laravel for COBOL",
-      "url": "https://github.com/pihedy/laravel-cobol",
-      "heat": "377 points",
-      "extra": "120 comments",
-      "summary": "Laravel for COBOL",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "url": "https://github.com/weavon/weavon",
+      "heat": "282 points",
+      "extra": "134 comments",
+      "summary": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "hackernews",
-      "title": "NixOS 26.11",
-      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-      "heat": "377 points",
-      "extra": "161 comments",
-      "summary": "NixOS 26.11",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "heat": "329 points",
+      "extra": "146 comments",
+      "summary": "An OS with no threads: The Actor Model",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "hackernews",
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "heat": "406 points",
-      "extra": "144 comments",
-      "summary": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "heat": "350 points",
+      "extra": "205 comments",
+      "summary": "Claude still falls for old jailbreak exploits",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "hackernews",
-      "title": "How Far Behind Are Open-Weight Models?",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "heat": "511 points",
-      "extra": "425 comments",
-      "summary": "How Far Behind Are Open-Weight Models?",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "heat": "408 points",
+      "extra": "183 comments",
+      "summary": "I just heard from a reliable source that ECC P-256 was broken",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Rex is now available to everyone",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "heat": "632 points",
-      "extra": "234 comments",
-      "summary": "Rex is now available to everyone",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "url": "https://blesswrong.com",
+      "heat": "467 points",
+      "extra": "348 comments",
+      "summary": "Into which trinitarian heresy hath ye fallen?",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Cloudflare will be fully post-quantum in 2027",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "heat": "757 points",
-      "extra": "407 comments",
-      "summary": "Cloudflare will be fully post-quantum in 2027",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "url": "https://cleanyour.tv",
+      "heat": "505 points",
+      "extra": "175 comments",
+      "summary": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Prelude 9B open European model",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "heat": "810 points",
-      "extra": "202 comments",
-      "summary": "Prelude 9B open European model",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "heat": "535 points",
+      "extra": "226 comments",
+      "summary": "My OpenAI Dot made a discovery without me asking",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "heat": "569 points",
+      "extra": "386 comments",
+      "summary": "Intellectual Debt After Generative AI",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "heat": "879 points",
+      "extra": "603 comments",
+      "summary": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "github",
-      "title": "XiaoYouChR/Ghost-Downloader-3/stargazers",
-      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/stargazers",
-      "heat": "833 stars today",
-      "extra": "The only downloader you need. 下载器的集大成者。",
-      "summary": "XiaoYouChR/Ghost-Downloader-3/stargazers",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "title": "TauricResearch/TradingAgents/stargazers",
+      "url": "https://github.com/TauricResearch/TradingAgents/stargazers",
+      "heat": "215 stars today",
+      "extra": "TradingAgents: Towards Agentic Finance Research",
+      "summary": "TauricResearch/TradingAgents/stargazers",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "github",
-      "title": "toeverything/AFFiNE/stargazers",
-      "url": "https://github.com/toeverything/AFFiNE/stargazers",
-      "heat": "446 stars today",
-      "extra": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
-      "summary": "toeverything/AFFiNE/stargazers",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
-    },
-    {
-      "source": "github",
-      "title": "Tracer-Cloud/opensre/stargazers",
-      "url": "https://github.com/Tracer-Cloud/opensre/stargazers",
-      "heat": "365 stars today",
-      "extra": "The open-source agent for CI/CD reliability.",
-      "summary": "Tracer-Cloud/opensre/stargazers",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
-    },
-    {
-      "source": "github",
-      "title": "mjmirza/app-store-compliance/stargazers",
-      "url": "https://github.com/mjmirza/app-store-compliance/stargazers",
-      "heat": "402 stars today",
-      "extra": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-      "summary": "mjmirza/app-store-compliance/stargazers",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
-    },
-    {
-      "source": "github",
-      "title": "google-labs-code/stitch-skills/stargazers",
-      "url": "https://github.com/google-labs-code/stitch-skills/stargazers",
-      "heat": "490 stars today",
-      "extra": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "summary": "google-labs-code/stitch-skills/stargazers",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
-    },
-    {
-      "source": "github",
-      "title": "mvanhorn/last30days-skill/stargazers",
-      "url": "https://github.com/mvanhorn/last30days-skill/stargazers",
-      "heat": "689 stars today",
-      "extra": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "summary": "mvanhorn/last30days-skill/stargazers",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
-    },
-    {
-      "source": "github",
-      "title": "cathrynlavery/diagram-design/stargazers",
-      "url": "https://github.com/cathrynlavery/diagram-design/stargazers",
-      "heat": "759 stars today",
-      "extra": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "summary": "cathrynlavery/diagram-design/stargazers",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
-    },
-    {
-      "source": "github",
-      "title": "openvinotoolkit/openvino/stargazers",
-      "url": "https://github.com/openvinotoolkit/openvino/stargazers",
-      "heat": "126 stars today",
-      "extra": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-      "summary": "openvinotoolkit/openvino/stargazers",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
-    },
-    {
-      "source": "github",
-      "title": "nginx/nginx/stargazers",
-      "url": "https://github.com/nginx/nginx/stargazers",
-      "heat": "119 stars today",
-      "extra": "The official NGINX Open Source repository.",
-      "summary": "nginx/nginx/stargazers",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
-    },
-    {
-      "source": "github",
-      "title": "firecrawl/firecrawl/stargazers",
-      "url": "https://github.com/firecrawl/firecrawl/stargazers",
-      "heat": "966 stars today",
-      "extra": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "summary": "firecrawl/firecrawl/stargazers",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "title": "ChromeDevTools/chrome-devtools-mcp/stargazers",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/stargazers",
+      "heat": "158 stars today",
+      "extra": "Chrome DevTools for coding agents",
+      "summary": "ChromeDevTools/chrome-devtools-mcp/stargazers",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "github",
       "title": "cursor/plugins/stargazers",
       "url": "https://github.com/cursor/plugins/stargazers",
-      "heat": "290 stars today",
+      "heat": "279 stars today",
       "extra": "Cursor plugin specification and official plugins",
       "summary": "cursor/plugins/stargazers",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "github",
-      "title": "jingyaogong/minimind/stargazers",
-      "url": "https://github.com/jingyaogong/minimind/stargazers",
-      "heat": "513 stars today",
-      "extra": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "summary": "jingyaogong/minimind/stargazers",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "title": "Infisical/infisical/stargazers",
+      "url": "https://github.com/Infisical/infisical/stargazers",
+      "heat": "66 stars today",
+      "extra": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "summary": "Infisical/infisical/stargazers",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "github",
-      "title": "HKUDS/CLI-Anything/stargazers",
-      "url": "https://github.com/HKUDS/CLI-Anything/stargazers",
-      "heat": "585 stars today",
-      "extra": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "summary": "HKUDS/CLI-Anything/stargazers",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "title": "BitterSecurity/Decepticon/stargazers",
+      "url": "https://github.com/BitterSecurity/Decepticon/stargazers",
+      "heat": "28 stars today",
+      "extra": "Autonomous Hacking Agent for Red Team",
+      "summary": "BitterSecurity/Decepticon/stargazers",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "github",
-      "title": "obra/superpowers/stargazers",
-      "url": "https://github.com/obra/superpowers/stargazers",
-      "heat": "904 stars today",
-      "extra": "An agentic skills framework & software development methodology that works.",
-      "summary": "obra/superpowers/stargazers",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "title": "ravindu644/Droidspaces-OSS/stargazers",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS/stargazers",
+      "heat": "135 stars today",
+      "extra": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "summary": "ravindu644/Droidspaces-OSS/stargazers",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     },
     {
       "source": "github",
-      "title": "elementalsouls/Claude-BugHunter/stargazers",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter/stargazers",
-      "heat": "1,422 stars today",
-      "extra": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "summary": "elementalsouls/Claude-BugHunter/stargazers",
-      "fetched_at": "2026-12-04T09:47:07+08:00"
+      "title": "Universidade-Livre/ciencia-da-computacao/stargazers",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao/stargazers",
+      "heat": "59 stars today",
+      "extra": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "summary": "Universidade-Livre/ciencia-da-computacao/stargazers",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
+    },
+    {
+      "source": "github",
+      "title": "andrewyng/openworker/stargazers",
+      "url": "https://github.com/andrewyng/openworker/stargazers",
+      "heat": "297 stars today",
+      "extra": "",
+      "summary": "andrewyng/openworker/stargazers",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
+    },
+    {
+      "source": "github",
+      "title": "thesysdev/openui/stargazers",
+      "url": "https://github.com/thesysdev/openui/stargazers",
+      "heat": "231 stars today",
+      "extra": "The Open Standard for Generative UI",
+      "summary": "thesysdev/openui/stargazers",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
+    },
+    {
+      "source": "github",
+      "title": "bitcoin/bitcoin/stargazers",
+      "url": "https://github.com/bitcoin/bitcoin/stargazers",
+      "heat": "49 stars today",
+      "extra": "Bitcoin Core integration/staging tree",
+      "summary": "bitcoin/bitcoin/stargazers",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
+    },
+    {
+      "source": "github",
+      "title": "mattpocock/skills/stargazers",
+      "url": "https://github.com/mattpocock/skills/stargazers",
+      "heat": "694 stars today",
+      "extra": "Skills for Real Engineers. Straight from my .agents directory.",
+      "summary": "mattpocock/skills/stargazers",
+      "fetched_at": "2026-12-05T16:49:54+08:00"
     }
   ]
 }
