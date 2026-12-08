@@ -1,339 +1,357 @@
 {
-  "generated_at": "2026-12-07T17:30:43+08:00",
+  "generated_at": "2026-12-08T19:40:48+08:00",
   "digest": "今天共收录 20 条热点，详情见下方卡片。",
   "items": [
     {
       "source": "v2ex",
-      "title": "短剧太上头了，有没有爽剧推荐",
-      "url": "https://www.v2ex.com/t/1262667",
-      "heat": "55 回复",
-      "extra": "剧集",
-      "summary": "短剧太上头了，有没有爽剧推荐",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
+      "title": "申请了一张招行 VISA 信用卡，请问用来订阅 GPT 需要注意什么？",
+      "url": "https://www.v2ex.com/t/1262943",
+      "heat": "48 回复",
+      "extra": "OpenAI",
+      "summary": "申请了一张招行 VISA 信用卡，请问用来订阅 GPT 需要注意什么？",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
     },
     {
       "source": "v2ex",
-      "title": "美股同学看过来，需要犀牛哥 vip 视频的可以留下联系方式",
-      "url": "https://www.v2ex.com/t/1262626",
-      "heat": "61 回复",
-      "extra": "投资",
-      "summary": "美股同学看过来，需要犀牛哥 vip 视频的可以留下联系方式",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
+      "title": "为什么大家都在用 Tailscale，而不是功能看起来差不多的 ZeroTier？",
+      "url": "https://www.v2ex.com/t/1263051",
+      "heat": "56 回复",
+      "extra": "宽带症候群",
+      "summary": "为什么大家都在用 Tailscale，而不是功能看起来差不多的 ZeroTier？",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
     },
     {
       "source": "v2ex",
-      "title": "[HyperAPI 中转站]这周继续送福利，评论留 ID，领取$15 体验额度",
-      "url": "https://www.v2ex.com/t/1262643",
-      "heat": "65 回复",
-      "extra": "推广",
-      "summary": "[HyperAPI 中转站]这周继续送福利，评论留 ID，领取$15 体验额度",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
+      "title": "为了放心下楼摸鱼，我做了一个 macOS 离席锁屏小工具 Slipout：锁屏不黑屏 + 支持展示 Claude Code / Codex / Gemini 工作进度（送 20 个激活码）",
+      "url": "https://www.v2ex.com/t/1262965",
+      "heat": "64 回复",
+      "extra": "分享创造",
+      "summary": "为了放心下楼摸鱼，我做了一个 macOS 离席锁屏小工具 Slipout：锁屏不黑屏 + 支持展示 Claude Code / Codex / Gemini 工作进度（送 20 个激活码）",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
     },
     {
       "source": "v2ex",
-      "title": "为啥不用客户端，而是用 CLI",
-      "url": "https://www.v2ex.com/t/1262621",
-      "heat": "65 回复",
+      "title": "有个朋友，已婚，分手十多年的前女友突然加好友诉苦婚姻，该如何对待",
+      "url": "https://www.v2ex.com/t/1263104",
+      "heat": "74 回复",
+      "extra": "生活",
+      "summary": "有个朋友，已婚，分手十多年的前女友突然加好友诉苦婚姻，该如何对待",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "不知不觉来到 V 站这么久了",
+      "url": "https://www.v2ex.com/t/1262949",
+      "heat": "75 回复",
       "extra": "程序员",
-      "summary": "为啥不用客户端，而是用 CLI",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
+      "summary": "不知不觉来到 V 站这么久了",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
     },
     {
       "source": "v2ex",
-      "title": "最开始只是为了和老婆一起玩《雪人兄弟》",
-      "url": "https://www.v2ex.com/t/1262611",
-      "heat": "73 回复",
-      "extra": "游戏",
-      "summary": "最开始只是为了和老婆一起玩《雪人兄弟》",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
+      "title": "身边有大龄女性么，55 岁以上未婚的，这样的女性退了休怎么生活",
+      "url": "https://www.v2ex.com/t/1262931",
+      "heat": "77 回复",
+      "extra": "生活",
+      "summary": "身边有大龄女性么，55 岁以上未婚的，这样的女性退了休怎么生活",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
     },
     {
       "source": "v2ex",
-      "title": "agent 开发到底在做什么",
-      "url": "https://www.v2ex.com/t/1262607",
-      "heat": "82 回复",
+      "title": "习惯用 cli 是原罪吗？",
+      "url": "https://www.v2ex.com/t/1262948",
+      "heat": "102 回复",
       "extra": "程序员",
-      "summary": "agent 开发到底在做什么",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
+      "summary": "习惯用 cli 是原罪吗？",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
     },
     {
       "source": "v2ex",
-      "title": "公司要降薪 2k，怎么办",
-      "url": "https://www.v2ex.com/t/1262609",
-      "heat": "103 回复",
+      "title": "apple 真黑啊。 光上架 app 就要 688 了。一点都不给个人开发者活路啊",
+      "url": "https://www.v2ex.com/t/1262946",
+      "heat": "102 回复",
+      "extra": "Apple",
+      "summary": "apple 真黑啊。 光上架 app 就要 688 了。一点都不给个人开发者活路啊",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "AI 时代下，看着那帮混子同事都能写出像模像样的代码了，很无力",
+      "url": "https://www.v2ex.com/t/1263011",
+      "heat": "122 回复",
       "extra": "职场话题",
-      "summary": "公司要降薪 2k，怎么办",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "震荡行情开个银河免 5 定投纳指或者 ETF 吧，股票也有免 5，抽键盘迈从 Ace 68 V2",
-      "url": "https://www.v2ex.com/t/1262606",
-      "heat": "103 回复",
-      "extra": "推广",
-      "summary": "震荡行情开个银河免 5 定投纳指或者 ETF 吧，股票也有免 5，抽键盘迈从 Ace 68 V2",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "大家目前旅游国内最满意的 TOP 城市是哪里？",
-      "url": "https://www.v2ex.com/t/1262635",
-      "heat": "107 回复",
-      "extra": "生活",
-      "summary": "大家目前旅游国内最满意的 TOP 城市是哪里？",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "[离婚] 第一次有了想法",
-      "url": "https://www.v2ex.com/t/1262723",
-      "heat": "146 回复",
-      "extra": "生活",
-      "summary": "[离婚] 第一次有了想法",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
+      "summary": "AI 时代下，看着那帮混子同事都能写出像模像样的代码了，很无力",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
     },
     {
       "source": "hackernews",
-      "title": "\"ARR\" Stands for \"Fraud\"",
-      "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
-      "heat": "188 points",
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "heat": "293 points",
+      "extra": "99 comments",
+      "summary": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "heat": "353 points",
+      "extra": "277 comments",
+      "summary": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "Tesla and SpaceX end talks over merger",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "heat": "360 points",
+      "extra": "583 comments",
+      "summary": "Tesla and SpaceX end talks over merger",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "heat": "376 points",
+      "extra": "109 comments",
+      "summary": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "url": "https://defyallchallenges.com/",
+      "heat": "377 points",
       "extra": "85 comments",
-      "summary": "\"ARR\" Stands for \"Fraud\"",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
+      "summary": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Hardware design rules you should never break",
-      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
-      "heat": "208 points",
-      "extra": "49 comments",
-      "summary": "Hardware design rules you should never break",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "heat": "382 points",
+      "extra": "346 comments",
+      "summary": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
-      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
-      "heat": "253 points",
-      "extra": "90 comments",
-      "summary": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "heat": "384 points",
+      "extra": "221 comments",
+      "summary": "Small acts of kindness matter more than you think (2023)",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
     },
     {
       "source": "hackernews",
-      "title": "How fast can you break an elliptic curve?",
-      "url": "https://ecdlp.live/",
-      "heat": "266 points",
-      "extra": "80 comments",
-      "summary": "How fast can you break an elliptic curve?",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
+      "title": "Ten years ago I asked HN for help",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "heat": "421 points",
+      "extra": "59 comments",
+      "summary": "Ten years ago I asked HN for help",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
     },
     {
       "source": "hackernews",
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "heat": "314 points",
-      "extra": "307 comments",
-      "summary": "NSA weighing restrictions on AI-powered cryptography work",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "heat": "556 points",
+      "extra": "150 comments",
+      "summary": "Critical Vulnerability Chain in TeamViewer Clients",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
-      "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
-      "heat": "333 points",
-      "extra": "154 comments",
-      "summary": "Intel confirms hyper-threading flaw across multiple CPU generations",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "heat": "566 points",
+      "extra": "187 comments",
+      "summary": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Anonymous Lean proof of resolution of singularities",
-      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-      "heat": "392 points",
-      "extra": "248 comments",
-      "summary": "Anonymous Lean proof of resolution of singularities",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "heat": "584 points",
+      "extra": "316 comments",
+      "summary": "They are vibecoding in the field",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "url": "https://twitter.com/game00dev/status/2129709935953076495",
-      "heat": "400 points",
-      "extra": "106 comments",
-      "summary": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
+      "title": "So all software is free as in money now?",
+      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "heat": "598 points",
+      "extra": "457 comments",
+      "summary": "So all software is free as in money now?",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
     },
     {
       "source": "hackernews",
-      "title": "I randomly started caring about coconut water",
-      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-      "heat": "440 points",
-      "extra": "294 comments",
-      "summary": "I randomly started caring about coconut water",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "heat": "644 points",
+      "extra": "150 comments",
+      "summary": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-      "url": "https://chetaslua.github.io/pelican-ride/",
-      "heat": "452 points",
-      "extra": "92 comments",
-      "summary": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
+      "title": "Ask HN: Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "heat": "758 points",
+      "extra": "653 comments",
+      "summary": "Ask HN: Is learning a waste of time?",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Cracking the cryptogram in a Zürich law firm's window",
-      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "heat": "529 points",
-      "extra": "81 comments",
-      "summary": "Cracking the cryptogram in a Zürich law firm's window",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "The bitter lesson for agent memory",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "heat": "622 points",
-      "extra": "184 comments",
-      "summary": "The bitter lesson for agent memory",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "heat": "641 points",
-      "extra": "360 comments",
-      "summary": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "heat": "906 points",
-      "extra": "318 comments",
-      "summary": "Making open-source models reliable research assistants for mathematicians",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "LLM UI smells and how to avoid them",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "heat": "945 points",
-      "extra": "312 comments",
-      "summary": "LLM UI smells and how to avoid them",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "heat": "1087 points",
+      "extra": "128 comments",
+      "summary": "Thank You HN: Six Years of Mathematics",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
     },
     {
       "source": "github",
-      "title": "BitterSecurity/Decepticon/stargazers",
-      "url": "https://github.com/BitterSecurity/Decepticon/stargazers",
-      "heat": "73 stars today",
-      "extra": "Autonomous Hacking Agent for Red Team",
-      "summary": "BitterSecurity/Decepticon/stargazers",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
+      "title": "goharbor/harbor/stargazers",
+      "url": "https://github.com/goharbor/harbor/stargazers",
+      "heat": "22 stars today",
+      "extra": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "summary": "goharbor/harbor/stargazers",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
     },
     {
       "source": "github",
-      "title": "ArnasDon/wacrm/stargazers",
-      "url": "https://github.com/ArnasDon/wacrm/stargazers",
-      "heat": "357 stars today",
-      "extra": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-      "summary": "ArnasDon/wacrm/stargazers",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
-    },
-    {
-      "source": "github",
-      "title": "thesysdev/openui/stargazers",
-      "url": "https://github.com/thesysdev/openui/stargazers",
-      "heat": "1,056 stars today",
-      "extra": "The Open Standard for Generative UI",
-      "summary": "thesysdev/openui/stargazers",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
+      "title": "rancher/rancher/stargazers",
+      "url": "https://github.com/rancher/rancher/stargazers",
+      "heat": "2 stars today",
+      "extra": "Complete container management platform",
+      "summary": "rancher/rancher/stargazers",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
     },
     {
       "source": "github",
       "title": "unslothai/unsloth/stargazers",
       "url": "https://github.com/unslothai/unsloth/stargazers",
-      "heat": "476 stars today",
+      "heat": "464 stars today",
       "extra": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "summary": "unslothai/unsloth/stargazers",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
+      "fetched_at": "2026-12-08T19:40:48+08:00"
+    },
+    {
+      "source": "github",
+      "title": "BitterSecurity/Decepticon/stargazers",
+      "url": "https://github.com/BitterSecurity/Decepticon/stargazers",
+      "heat": "713 stars today",
+      "extra": "Autonomous Hacking Agent for Red Team",
+      "summary": "BitterSecurity/Decepticon/stargazers",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
+    },
+    {
+      "source": "github",
+      "title": "magnitudedev/magnitude/stargazers",
+      "url": "https://github.com/magnitudedev/magnitude/stargazers",
+      "heat": "1,416 stars today",
+      "extra": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "summary": "magnitudedev/magnitude/stargazers",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
+    },
+    {
+      "source": "github",
+      "title": "nodejs/node/stargazers",
+      "url": "https://github.com/nodejs/node/stargazers",
+      "heat": "79 stars today",
+      "extra": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "summary": "nodejs/node/stargazers",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
+    },
+    {
+      "source": "github",
+      "title": "elastic/elasticsearch/stargazers",
+      "url": "https://github.com/elastic/elasticsearch/stargazers",
+      "heat": "40 stars today",
+      "extra": "Free and Open Source, Distributed, RESTful Search Engine",
+      "summary": "elastic/elasticsearch/stargazers",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
+    },
+    {
+      "source": "github",
+      "title": "thesysdev/openui/stargazers",
+      "url": "https://github.com/thesysdev/openui/stargazers",
+      "heat": "1,182 stars today",
+      "extra": "The Open Standard for Generative UI",
+      "summary": "thesysdev/openui/stargazers",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
+    },
+    {
+      "source": "github",
+      "title": "rohitg00/ai-engineering-from-scratch/stargazers",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch/stargazers",
+      "heat": "219 stars today",
+      "extra": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "summary": "rohitg00/ai-engineering-from-scratch/stargazers",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
+    },
+    {
+      "source": "github",
+      "title": "fluxcd/flux2/stargazers",
+      "url": "https://github.com/fluxcd/flux2/stargazers",
+      "heat": "5 stars today",
+      "extra": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "summary": "fluxcd/flux2/stargazers",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
+    },
+    {
+      "source": "github",
+      "title": "prettier/prettier/stargazers",
+      "url": "https://github.com/prettier/prettier/stargazers",
+      "heat": "17 stars today",
+      "extra": "Prettier is an opinionated code formatter.",
+      "summary": "prettier/prettier/stargazers",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
+    },
+    {
+      "source": "github",
+      "title": "ruvnet/ruflo/stargazers",
+      "url": "https://github.com/ruvnet/ruflo/stargazers",
+      "heat": "135 stars today",
+      "extra": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "summary": "ruvnet/ruflo/stargazers",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
     },
     {
       "source": "github",
       "title": "RinDig/icm-architect/stargazers",
       "url": "https://github.com/RinDig/icm-architect/stargazers",
-      "heat": "2,723 stars today",
+      "heat": "1,704 stars today",
       "extra": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "summary": "RinDig/icm-architect/stargazers",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
+      "fetched_at": "2026-12-08T19:40:48+08:00"
+    },
+    {
+      "source": "github",
+      "title": "helm/helm/stargazers",
+      "url": "https://github.com/helm/helm/stargazers",
+      "heat": "17 stars today",
+      "extra": "The Kubernetes Package Manager",
+      "summary": "helm/helm/stargazers",
+      "fetched_at": "2026-12-08T19:40:48+08:00"
     },
     {
       "source": "github",
       "title": "ChromeDevTools/chrome-devtools-mcp/stargazers",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/stargazers",
-      "heat": "405 stars today",
+      "heat": "400 stars today",
       "extra": "Chrome DevTools for coding agents",
       "summary": "ChromeDevTools/chrome-devtools-mcp/stargazers",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
-    },
-    {
-      "source": "github",
-      "title": "Infisical/infisical/stargazers",
-      "url": "https://github.com/Infisical/infisical/stargazers",
-      "heat": "702 stars today",
-      "extra": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "summary": "Infisical/infisical/stargazers",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
-    },
-    {
-      "source": "github",
-      "title": "jesdga95/basalt/stargazers",
-      "url": "https://github.com/jesdga95/basalt/stargazers",
-      "heat": "304 stars today",
-      "extra": "Local inference engine optimized for NVIDIA Blackwell",
-      "summary": "jesdga95/basalt/stargazers",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
-    },
-    {
-      "source": "github",
-      "title": "jundot/omlx/stargazers",
-      "url": "https://github.com/jundot/omlx/stargazers",
-      "heat": "306 stars today",
-      "extra": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "summary": "jundot/omlx/stargazers",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
-    },
-    {
-      "source": "github",
-      "title": "andrewyng/openworker/stargazers",
-      "url": "https://github.com/andrewyng/openworker/stargazers",
-      "heat": "427 stars today",
-      "extra": "",
-      "summary": "andrewyng/openworker/stargazers",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
-    },
-    {
-      "source": "github",
-      "title": "bitcoin/bitcoin/stargazers",
-      "url": "https://github.com/bitcoin/bitcoin/stargazers",
-      "heat": "276 stars today",
-      "extra": "Bitcoin Core integration/staging tree",
-      "summary": "bitcoin/bitcoin/stargazers",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
-    },
-    {
-      "source": "github",
-      "title": "Niko1221/Strata/stargazers",
-      "url": "https://github.com/Niko1221/Strata/stargazers",
-      "heat": "1,170 stars today",
-      "extra": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "summary": "Niko1221/Strata/stargazers",
-      "fetched_at": "2026-12-07T17:30:40+08:00"
+      "fetched_at": "2026-12-08T19:40:48+08:00"
     }
   ]
 }
