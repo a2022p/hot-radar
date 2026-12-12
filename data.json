@@ -1,348 +1,339 @@
 {
-  "generated_at": "2026-12-12T00:07:08+08:00",
+  "generated_at": "2026-12-12T23:23:51+08:00",
   "digest": "今天共收录 20 条热点，详情见下方卡片。",
   "items": [
     {
       "source": "v2ex",
-      "title": "不降薪找不到工作了吗？",
-      "url": "https://www.v2ex.com/t/1263776",
-      "heat": "82 回复",
+      "title": "想在家架一个机房式服务器，朋友们有推荐的型号吗，要安静的",
+      "url": "https://www.v2ex.com/t/1264068",
+      "heat": "21 回复",
       "extra": "问与答",
-      "summary": "不降薪找不到工作了吗？",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
+      "summary": "想在家架一个机房式服务器，朋友们有推荐的型号吗，要安静的",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
     },
     {
       "source": "v2ex",
-      "title": "做一个 18 禁网站的核心挑战是什么？",
-      "url": "https://www.v2ex.com/t/1263861",
-      "heat": "86 回复",
+      "title": "GPT-6.3 Astra 发布，全面升级",
+      "url": "https://www.v2ex.com/t/1264041",
+      "heat": "22 回复",
+      "extra": "OpenAI",
+      "summary": "GPT-6.3 Astra 发布，全面升级",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "GPT-6.3 Astra 到底咋样啊",
+      "url": "https://www.v2ex.com/t/1264062",
+      "heat": "24 回复",
+      "extra": "OpenAI",
+      "summary": "GPT-6.3 Astra 到底咋样啊",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "从我被喝茶 到闲鱼正式不允许境外 AI 服务 还不到一周",
+      "url": "https://www.v2ex.com/t/1264095",
+      "heat": "27 回复",
       "extra": "程序员",
-      "summary": "做一个 18 禁网站的核心挑战是什么？",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
+      "summary": "从我被喝茶 到闲鱼正式不允许境外 AI 服务 还不到一周",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
     },
     {
       "source": "v2ex",
-      "title": "Orca 很好，但它太重了，我做了轻量开源的原生 App「Cove」，无 WebView 套壳，支持原生 iOS 和 Android",
-      "url": "https://www.v2ex.com/t/1263766",
-      "heat": "90 回复",
+      "title": "为什么大家这么喜欢旁路由而不是二级路由",
+      "url": "https://www.v2ex.com/t/1264032",
+      "heat": "29 回复",
+      "extra": "路由器",
+      "summary": "为什么大家这么喜欢旁路由而不是二级路由",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "没有人觉得“数字游民”这个概念本身很骗局吗",
+      "url": "https://www.v2ex.com/t/1264097",
+      "heat": "30 回复",
+      "extra": "数字游民",
+      "summary": "没有人觉得“数字游民”这个概念本身很骗局吗",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "看看你的咪咪，想看谁就发给谁。",
+      "url": "https://www.v2ex.com/t/1264131",
+      "heat": "37 回复",
       "extra": "分享创造",
-      "summary": "Orca 很好，但它太重了，我做了轻量开源的原生 App「Cove」，无 WebView 套壳，支持原生 iOS 和 Android",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
+      "summary": "看看你的咪咪，想看谁就发给谁。",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
     },
     {
       "source": "v2ex",
-      "title": "求助, 发现家里人在赌博该怎么办",
-      "url": "https://www.v2ex.com/t/1263817",
-      "heat": "96 回复",
+      "title": "GPT-6.3 Astra 这一波 直接真正拉开了与国模的差距",
+      "url": "https://www.v2ex.com/t/1264108",
+      "heat": "38 回复",
+      "extra": "OpenAI",
+      "summary": "GPT-6.3 Astra 这一波 直接真正拉开了与国模的差距",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "瘫坐！6.3 很好用！",
+      "url": "https://www.v2ex.com/t/1264049",
+      "heat": "57 回复",
+      "extra": "OpenAI",
+      "summary": "瘫坐！6.3 很好用！",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "何去，何从",
+      "url": "https://www.v2ex.com/t/1264100",
+      "heat": "77 回复",
       "extra": "问与答",
-      "summary": "求助, 发现家里人在赌博该怎么办",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "请教一下海归入职地方国企的问题",
-      "url": "https://www.v2ex.com/t/1263834",
-      "heat": "97 回复",
-      "extra": "职场话题",
-      "summary": "请教一下海归入职地方国企的问题",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "上了 10 年班才发现 windows 可以快速复制绝对路径",
-      "url": "https://www.v2ex.com/t/1263801",
-      "heat": "116 回复",
-      "extra": "程序员",
-      "summary": "上了 10 年班才发现 windows 可以快速复制绝对路径",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "刚在 x 上看到一个话题 你用的第一个代码编辑器是什么？",
-      "url": "https://www.v2ex.com/t/1263831",
-      "heat": "121 回复",
-      "extra": "问与答",
-      "summary": "刚在 x 上看到一个话题 你用的第一个代码编辑器是什么？",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "求助，老公被裁后在家炒股一年",
-      "url": "https://www.v2ex.com/t/1263917",
-      "heat": "200 回复",
-      "extra": "生活",
-      "summary": "求助，老公被裁后在家炒股一年",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
+      "summary": "何去，何从",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Don McLean has died",
-      "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
-      "heat": "198 points",
-      "extra": "98 comments",
-      "summary": "Don McLean has died",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "Pretraining data can play a large role in misalignment",
-      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "heat": "220 points",
-      "extra": "168 comments",
-      "summary": "Pretraining data can play a large role in misalignment",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
-      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
-      "heat": "232 points",
+      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "heat": "171 points",
       "extra": "91 comments",
-      "summary": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
+      "summary": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Compromising Global Passport, Visa and Immigration Systems",
-      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-      "heat": "288 points",
-      "extra": "93 comments",
-      "summary": "Compromising Global Passport, Visa and Immigration Systems",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
-      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-      "heat": "304 points",
-      "extra": "125 comments",
-      "summary": "Whoops We All Relied on Microsoft and Got Burned Again",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "DeepSeek weighs $250B IPO, filing by February",
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-      "heat": "307 points",
-      "extra": "378 comments",
-      "summary": "DeepSeek weighs $250B IPO, filing by February",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "OpenFace – a permanent archive for open-source AI models",
-      "url": "https://openface.co/",
-      "heat": "319 points",
-      "extra": "77 comments",
-      "summary": "OpenFace – a permanent archive for open-source AI models",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-      "heat": "408 points",
-      "extra": "220 comments",
-      "summary": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "Bring back netbooks please",
-      "url": "https://jetgirl.art/bring-back-netbooks-please/",
-      "heat": "532 points",
-      "extra": "497 comments",
-      "summary": "Bring back netbooks please",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "heat": "561 points",
-      "extra": "287 comments",
-      "summary": "Gemini Transcribe 1",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "GitLab pushes a prompt injection to every instance",
-      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-      "heat": "723 points",
-      "extra": "389 comments",
-      "summary": "GitLab pushes a prompt injection to every instance",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "Attention really is all you need",
-      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-      "heat": "727 points",
-      "extra": "242 comments",
-      "summary": "Attention really is all you need",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "Is your son an open source AI hacker?",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "heat": "842 points",
-      "extra": "146 comments",
-      "summary": "Is your son an open source AI hacker?",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "Evangelion UI",
-      "url": "https://www.ff.bio/ui/evangelion",
-      "heat": "954 points",
+      "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
+      "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
+      "heat": "176 points",
       "extra": "165 comments",
-      "summary": "Evangelion UI",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
+      "summary": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "heat": "1220 points",
-      "extra": "530 comments",
-      "summary": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
+      "title": "Notes on the TRACE Act",
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "heat": "209 points",
+      "extra": "74 comments",
+      "summary": "Notes on the TRACE Act",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "A kind thing more people should do",
+      "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+      "heat": "230 points",
+      "extra": "65 comments",
+      "summary": "A kind thing more people should do",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "My bike was stolen. I tracked it down and got it back",
+      "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
+      "heat": "266 points",
+      "extra": "313 comments",
+      "summary": "My bike was stolen. I tracked it down and got it back",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "heat": "281 points",
+      "extra": "122 comments",
+      "summary": "Ask HN: Technical books for learning AI?",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: I built a retro game console for my kids",
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "heat": "322 points",
+      "extra": "80 comments",
+      "summary": "Show HN: I built a retro game console for my kids",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "Cosmopolitan v5.0",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "heat": "352 points",
+      "extra": "89 comments",
+      "summary": "Cosmopolitan v5.0",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "Detecting unreported random number generation in scientific papers",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "heat": "402 points",
+      "extra": "111 comments",
+      "summary": "Detecting unreported random number generation in scientific papers",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "heat": "404 points",
+      "extra": "118 comments",
+      "summary": "Search smuggling: AI rigs its research to prove its point",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "heat": "416 points",
+      "extra": "96 comments",
+      "summary": "How Diplomats See the World",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "Jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "heat": "417 points",
+      "extra": "77 comments",
+      "summary": "Jank is being renamed to ClojureNative",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
+      "heat": "486 points",
+      "extra": "148 comments",
+      "summary": "A Statement from Cryptography Researchers",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "Portable Markdown – A PDF Alternative",
+      "url": "https://portablemarkdown.com",
+      "heat": "492 points",
+      "extra": "224 comments",
+      "summary": "Portable Markdown – A PDF Alternative",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "heat": "1590 points",
+      "extra": "876 comments",
+      "summary": "GPT-6.3 Astra",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
     },
     {
       "source": "github",
-      "title": "xtool-org/xtool/stargazers",
-      "url": "https://github.com/xtool-org/xtool/stargazers",
-      "heat": "531 stars today",
-      "extra": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
-      "summary": "xtool-org/xtool/stargazers",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
-    },
-    {
-      "source": "github",
-      "title": "zed-industries/gpui/stargazers",
-      "url": "https://github.com/zed-industries/gpui/stargazers",
-      "heat": "1,078 stars today",
-      "extra": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "summary": "zed-industries/gpui/stargazers",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
-    },
-    {
-      "source": "github",
-      "title": "XiaomingX/ai-money-maker-handbook/stargazers",
-      "url": "https://github.com/XiaomingX/ai-money-maker-handbook/stargazers",
-      "heat": "1,312 stars today",
-      "extra": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-      "summary": "XiaomingX/ai-money-maker-handbook/stargazers",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
-    },
-    {
-      "source": "github",
-      "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2/stargazers",
-      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/stargazers",
-      "heat": "12 stars today",
-      "extra": "",
-      "summary": "PathOfBuildingCommunity/PathOfBuilding-PoE2/stargazers",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
+      "title": "twobirdsfly/Hentai-Park/stargazers",
+      "url": "https://github.com/twobirdsfly/Hentai-Park/stargazers",
+      "heat": "1,638 stars today",
+      "extra": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "summary": "twobirdsfly/Hentai-Park/stargazers",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
     },
     {
       "source": "github",
       "title": "weave-os/router/stargazers",
       "url": "https://github.com/weave-os/router/stargazers",
-      "heat": "93 stars today",
+      "heat": "293 stars today",
       "extra": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
       "summary": "weave-os/router/stargazers",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
+      "fetched_at": "2026-12-12T23:23:50+08:00"
     },
     {
       "source": "github",
       "title": "DietrichGebert/ponytail/stargazers",
       "url": "https://github.com/DietrichGebert/ponytail/stargazers",
-      "heat": "645 stars today",
+      "heat": "1,110 stars today",
       "extra": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "summary": "DietrichGebert/ponytail/stargazers",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
+      "fetched_at": "2026-12-12T23:23:50+08:00"
     },
     {
       "source": "github",
-      "title": "MervinPraison/PraisonAI/stargazers",
-      "url": "https://github.com/MervinPraison/PraisonAI/stargazers",
-      "heat": "24 stars today",
-      "extra": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "summary": "MervinPraison/PraisonAI/stargazers",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
+      "title": "NousResearch/hermes-agent/stargazers",
+      "url": "https://github.com/NousResearch/hermes-agent/stargazers",
+      "heat": "336 stars today",
+      "extra": "The agent that grows with you",
+      "summary": "NousResearch/hermes-agent/stargazers",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
     },
     {
       "source": "github",
-      "title": "MiniMax-AI/minimax-code/stargazers",
-      "url": "https://github.com/MiniMax-AI/minimax-code/stargazers",
-      "heat": "413 stars today",
-      "extra": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-      "summary": "MiniMax-AI/minimax-code/stargazers",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
-    },
-    {
-      "source": "github",
-      "title": "forcedotcom/sf-skills/stargazers",
-      "url": "https://github.com/forcedotcom/sf-skills/stargazers",
-      "heat": "213 stars today",
-      "extra": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "summary": "forcedotcom/sf-skills/stargazers",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
-    },
-    {
-      "source": "github",
-      "title": "hindsightai/hindsight/stargazers",
-      "url": "https://github.com/hindsightai/hindsight/stargazers",
-      "heat": "1,288 stars today",
-      "extra": "Hindsight: Agent Memory That Learns",
-      "summary": "hindsightai/hindsight/stargazers",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
-    },
-    {
-      "source": "github",
-      "title": "KKKKhazix/khazix-skills/stargazers",
-      "url": "https://github.com/KKKKhazix/khazix-skills/stargazers",
-      "heat": "175 stars today",
-      "extra": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-      "summary": "KKKKhazix/khazix-skills/stargazers",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
+      "title": "CopilotKit/OpenBot/stargazers",
+      "url": "https://github.com/CopilotKit/OpenBot/stargazers",
+      "heat": "223 stars today",
+      "extra": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "summary": "CopilotKit/OpenBot/stargazers",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
     },
     {
       "source": "github",
       "title": "koala73/worldmonitor/stargazers",
       "url": "https://github.com/koala73/worldmonitor/stargazers",
-      "heat": "673 stars today",
+      "heat": "608 stars today",
       "extra": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "summary": "koala73/worldmonitor/stargazers",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
-    },
-    {
-      "source": "github",
-      "title": "langbot-app/LangBot/stargazers",
-      "url": "https://github.com/langbot-app/LangBot/stargazers",
-      "heat": "1,555 stars today",
-      "extra": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "summary": "langbot-app/LangBot/stargazers",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
+      "fetched_at": "2026-12-12T23:23:50+08:00"
     },
     {
       "source": "github",
       "title": "cloudflare/security-audit-skill/stargazers",
       "url": "https://github.com/cloudflare/security-audit-skill/stargazers",
-      "heat": "453 stars today",
+      "heat": "1,418 stars today",
       "extra": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "summary": "cloudflare/security-audit-skill/stargazers",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
+      "fetched_at": "2026-12-12T23:23:50+08:00"
+    },
+    {
+      "source": "github",
+      "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2/stargazers",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/stargazers",
+      "heat": "108 stars today",
+      "extra": "",
+      "summary": "PathOfBuildingCommunity/PathOfBuilding-PoE2/stargazers",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
+    },
+    {
+      "source": "github",
+      "title": "BaaRai/ARTEX/stargazers",
+      "url": "https://github.com/BaaRai/ARTEX/stargazers",
+      "heat": "1,501 stars today",
+      "extra": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "summary": "BaaRai/ARTEX/stargazers",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
+    },
+    {
+      "source": "github",
+      "title": "langbot-app/LangBot/stargazers",
+      "url": "https://github.com/langbot-app/LangBot/stargazers",
+      "heat": "926 stars today",
+      "extra": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "summary": "langbot-app/LangBot/stargazers",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
+    },
+    {
+      "source": "github",
+      "title": "zed-industries/gpui/stargazers",
+      "url": "https://github.com/zed-industries/gpui/stargazers",
+      "heat": "648 stars today",
+      "extra": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "summary": "zed-industries/gpui/stargazers",
+      "fetched_at": "2026-12-12T23:23:50+08:00"
     },
     {
       "source": "github",
       "title": "mksglu/context-mode/stargazers",
       "url": "https://github.com/mksglu/context-mode/stargazers",
-      "heat": "469 stars today",
+      "heat": "1,273 stars today",
       "extra": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "summary": "mksglu/context-mode/stargazers",
-      "fetched_at": "2026-12-12T00:07:06+08:00"
+      "fetched_at": "2026-12-12T23:23:50+08:00"
     }
   ]
 }
