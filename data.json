@@ -1,330 +1,321 @@
 {
-  "generated_at": "2026-12-17T14:54:21+08:00",
+  "generated_at": "2026-12-18T14:17:44+08:00",
   "digest": "今天共收录 20 条热点，详情见下方卡片。",
   "items": [
     {
       "source": "v2ex",
-      "title": "美团外卖的抽成真的很高吗",
-      "url": "https://www.v2ex.com/t/1265323",
-      "heat": "44 回复",
-      "extra": "创业组队",
-      "summary": "美团外卖的抽成真的很高吗",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "真的只有程序员群体喜欢晒自己的工资吗？",
-      "url": "https://www.v2ex.com/t/1265354",
-      "heat": "50 回复",
-      "extra": "职场话题",
-      "summary": "真的只有程序员群体喜欢晒自己的工资吗？",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "chatgpt 的 plus 用户今早重置了",
-      "url": "https://www.v2ex.com/t/1265332",
-      "heat": "61 回复",
-      "extra": "OpenAI",
-      "summary": "chatgpt 的 plus 用户今早重置了",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "Bandizip 有替代品么？",
-      "url": "https://www.v2ex.com/t/1265318",
-      "heat": "61 回复",
+      "title": "支付宝礼品卡的道路彻底走不通了；没有 VISA 卡的咋办呀？",
+      "url": "https://www.v2ex.com/t/1265626",
+      "heat": "39 回复",
       "extra": "程序员",
-      "summary": "Bandizip 有替代品么？",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "summary": "支付宝礼品卡的道路彻底走不通了；没有 VISA 卡的咋办呀？",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "v2ex",
-      "title": "分享一下大家使用的牙刷吧",
-      "url": "https://www.v2ex.com/t/1265339",
-      "heat": "74 回复",
-      "extra": "生活",
-      "summary": "分享一下大家使用的牙刷吧",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "title": "token 效率？我发现 deepseek 一直在干（toks 高），但是不出活。gpt 干着很慢（toks 低）但是很快就出活。",
+      "url": "https://www.v2ex.com/t/1265602",
+      "heat": "42 回复",
+      "extra": "问与答",
+      "summary": "token 效率？我发现 deepseek 一直在干（toks 高），但是不出活。gpt 干着很慢（toks 低）但是很快就出活。",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "v2ex",
-      "title": "复联五可能是最差的一部复联",
-      "url": "https://www.v2ex.com/t/1265335",
-      "heat": "79 回复",
-      "extra": "电影",
-      "summary": "复联五可能是最差的一部复联",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "title": "大家体验 skydive 了吗，这么逆天但是站里好像没人聊",
+      "url": "https://www.v2ex.com/t/1265493",
+      "heat": "50 回复",
+      "extra": "OpenAI",
+      "summary": "大家体验 skydive 了吗，这么逆天但是站里好像没人聊",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "v2ex",
-      "title": "我发现我自己看不起工人和外卖员，或者说害怕成为他们。",
-      "url": "https://www.v2ex.com/t/1265284",
-      "heat": "87 回复",
+      "title": "早上跟同事讨论了手机上的云服务的问题. 大伙都开云服务了吗?",
+      "url": "https://www.v2ex.com/t/1265642",
+      "heat": "54 回复",
+      "extra": "iCloud",
+      "summary": "早上跟同事讨论了手机上的云服务的问题. 大伙都开云服务了吗?",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "用 Rust、GPUI 写了一个 B 站桌面客户端",
+      "url": "https://www.v2ex.com/t/1265458",
+      "heat": "64 回复",
+      "extra": "程序员",
+      "summary": "用 Rust、GPUI 写了一个 B 站桌面客户端",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "下个月提车了，几个问题请教下大家",
+      "url": "https://www.v2ex.com/t/1265478",
+      "heat": "66 回复",
+      "extra": "汽车",
+      "summary": "下个月提车了，几个问题请教下大家",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "全民 AI 时代，为什么大厂反而裁员少了？",
+      "url": "https://www.v2ex.com/t/1265454",
+      "heat": "73 回复",
       "extra": "职场话题",
-      "summary": "我发现我自己看不起工人和外卖员，或者说害怕成为他们。",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "summary": "全民 AI 时代，为什么大厂反而裁员少了？",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "v2ex",
-      "title": "想知道以前古法编程大家在公司是怎么写代码的？",
-      "url": "https://www.v2ex.com/t/1265343",
-      "heat": "99 回复",
-      "extra": "职场话题",
-      "summary": "想知道以前古法编程大家在公司是怎么写代码的？",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "title": "一觉醒来，全公司的账号全部被封.....",
+      "url": "https://www.v2ex.com/t/1265609",
+      "heat": "75 回复",
+      "extra": "Claude",
+      "summary": "一觉醒来，全公司的账号全部被封.....",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "v2ex",
-      "title": "家里给了 20 万创业，我抽点福利给 v 友",
-      "url": "https://www.v2ex.com/t/1265201",
-      "heat": "298 回复",
-      "extra": "推广",
-      "summary": "家里给了 20 万创业，我抽点福利给 v 友",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "title": "个人微信自动收款，终于跑通了！",
+      "url": "https://www.v2ex.com/t/1265537",
+      "heat": "76 回复",
+      "extra": "程序员",
+      "summary": "个人微信自动收款，终于跑通了！",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Upcoming Critical PHP Security Release",
-      "url": "https://www.php.net/archive/2026.php",
-      "heat": "210 points",
-      "extra": "126 comments",
-      "summary": "Upcoming Critical PHP Security Release",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "heat": "235 points",
+      "extra": "35 comments",
+      "summary": "Magnolia, a free post-quantum CA operated in Europe",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai/",
-      "heat": "244 points",
-      "extra": "51 comments",
-      "summary": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "heat": "235 points",
+      "extra": "100 comments",
+      "summary": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "heat": "284 points",
-      "extra": "111 comments",
-      "summary": "Gemini Live 1 and Gemini Live Duplex 1",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+      "heat": "326 points",
+      "extra": "347 comments",
+      "summary": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "heat": "301 points",
-      "extra": "108 comments",
-      "summary": "Linux privilege escalation on every kernel from v4.20",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "heat": "330 points",
+      "extra": "99 comments",
+      "summary": "Keycloak authentication bypass/account takeover vulnerability",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Windscribe Is Leaving Canada",
-      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-      "heat": "309 points",
-      "extra": "43 comments",
-      "summary": "Windscribe Is Leaving Canada",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "heat": "410 points",
+      "extra": "201 comments",
+      "summary": "1Password autofill leaked name, email and partial card numbers",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-      "heat": "328 points",
-      "extra": "85 comments",
-      "summary": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "title": "Google Search now forcing login after 30 results",
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "heat": "445 points",
+      "extra": "243 comments",
+      "summary": "Google Search now forcing login after 30 results",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "heat": "409 points",
-      "extra": "119 comments",
-      "summary": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "title": "Reflections on xkcd's “Internet Friends”",
+      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "heat": "503 points",
+      "extra": "347 comments",
+      "summary": "Reflections on xkcd's “Internet Friends”",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "hackernews",
-      "title": "AI undermines decades of research on effective problem solving",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "heat": "453 points",
-      "extra": "196 comments",
-      "summary": "AI undermines decades of research on effective problem solving",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "heat": "553 points",
+      "extra": "325 comments",
+      "summary": "Claude Conjectures",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "heat": "461 points",
-      "extra": "216 comments",
-      "summary": "Micron and Apple expand partnership with American-made memory",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "title": "Unshredding the Epstein Files",
+      "url": "https://thijs.net/posts/epstein-files-unshredded",
+      "heat": "558 points",
+      "extra": "215 comments",
+      "summary": "Unshredding the Epstein Files",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
-      "heat": "479 points",
-      "extra": "357 comments",
-      "summary": "Allstate has been attacked almost continuously by AI tools",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "heat": "677 points",
+      "extra": "263 comments",
+      "summary": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
-      "heat": "484 points",
-      "extra": "121 comments",
-      "summary": "Opensky – Open-source alternative to OpenAI Skydive",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "heat": "887 points",
+      "extra": "516 comments",
+      "summary": "Goodbye Electron: Native desktop and web on Rune",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "heat": "676 points",
-      "extra": "312 comments",
-      "summary": "Gemini Titanium",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "heat": "1183 points",
+      "extra": "316 comments",
+      "summary": "Mistral 5 Nano and Flash",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "heat": "1409 points",
+      "extra": "392 comments",
+      "summary": "Bill C-22's passage is a generational mistake",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "hackernews",
       "title": "Own Your Phone",
       "url": "https://www.ownyourphone.org/",
-      "heat": "981 points",
-      "extra": "274 comments",
+      "heat": "1785 points",
+      "extra": "511 comments",
       "summary": "Own Your Phone",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "url": "https://news.ycombinator.com/item?id=50927980",
-      "heat": "1135 points",
-      "extra": "446 comments",
-      "summary": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "The end of Anna's Archive",
-      "url": "https://annas-archive.gl/",
-      "heat": "2833 points",
-      "extra": "691 comments",
-      "summary": "The end of Anna's Archive",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "title": "Internet Friends",
+      "url": "https://xkcd.com/3338/",
+      "heat": "2405 points",
+      "extra": "490 comments",
+      "summary": "Internet Friends",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "github",
-      "title": "gofiber/fiber/stargazers",
-      "url": "https://github.com/gofiber/fiber/stargazers",
-      "heat": "33 stars today",
-      "extra": "⚡️ Express inspired web framework written in Go",
-      "summary": "gofiber/fiber/stargazers",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
-    },
-    {
-      "source": "github",
-      "title": "aquasecurity/trivy/stargazers",
-      "url": "https://github.com/aquasecurity/trivy/stargazers",
-      "heat": "48 stars today",
-      "extra": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "summary": "aquasecurity/trivy/stargazers",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
-    },
-    {
-      "source": "github",
-      "title": "vllm-project/vllm-ascend/stargazers",
-      "url": "https://github.com/vllm-project/vllm-ascend/stargazers",
-      "heat": "6 stars today",
-      "extra": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "summary": "vllm-project/vllm-ascend/stargazers",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
-    },
-    {
-      "source": "github",
-      "title": "jamwithai/production-agentic-rag-course/stargazers",
-      "url": "https://github.com/jamwithai/production-agentic-rag-course/stargazers",
-      "heat": "173 stars today",
-      "extra": "",
-      "summary": "jamwithai/production-agentic-rag-course/stargazers",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
-    },
-    {
-      "source": "github",
-      "title": "horizon-rust/horizon/stargazers",
-      "url": "https://github.com/horizon-rust/horizon/stargazers",
-      "heat": "1,040 stars today",
-      "extra": "Minecraft 26.3 rewritten in Rust.",
-      "summary": "horizon-rust/horizon/stargazers",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
-    },
-    {
-      "source": "github",
-      "title": "Zaneris/passenger/stargazers",
-      "url": "https://github.com/Zaneris/passenger/stargazers",
-      "heat": "523 stars today",
-      "extra": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-      "summary": "Zaneris/passenger/stargazers",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "title": "obra/superpowers/stargazers",
+      "url": "https://github.com/obra/superpowers/stargazers",
+      "heat": "571 stars today",
+      "extra": "An agentic skills framework & software development methodology that works.",
+      "summary": "obra/superpowers/stargazers",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "github",
       "title": "BitterSecurity/Decepticon/stargazers",
       "url": "https://github.com/BitterSecurity/Decepticon/stargazers",
-      "heat": "2,614 stars today",
+      "heat": "1,419 stars today",
       "extra": "Autonomous Hacking Agent for Red Team",
       "summary": "BitterSecurity/Decepticon/stargazers",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "github",
-      "title": "mattpocock/skills/stargazers",
-      "url": "https://github.com/mattpocock/skills/stargazers",
-      "heat": "1,313 stars today",
-      "extra": "Skills for Real Engineers. Straight from my .agents directory.",
-      "summary": "mattpocock/skills/stargazers",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "title": "Zaneris/passenger/stargazers",
+      "url": "https://github.com/Zaneris/passenger/stargazers",
+      "heat": "386 stars today",
+      "extra": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "summary": "Zaneris/passenger/stargazers",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "github",
-      "title": "shanraisshan/claude-code-best-practice/stargazers",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice/stargazers",
-      "heat": "753 stars today",
-      "extra": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "summary": "shanraisshan/claude-code-best-practice/stargazers",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "title": "aquasecurity/trivy/stargazers",
+      "url": "https://github.com/aquasecurity/trivy/stargazers",
+      "heat": "369 stars today",
+      "extra": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "summary": "aquasecurity/trivy/stargazers",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "github",
-      "title": "heygen-com/hyperframes/stargazers",
-      "url": "https://github.com/heygen-com/hyperframes/stargazers",
-      "heat": "2,118 stars today",
-      "extra": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "summary": "heygen-com/hyperframes/stargazers",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "title": "commaai/openpilot/stargazers",
+      "url": "https://github.com/commaai/openpilot/stargazers",
+      "heat": "218 stars today",
+      "extra": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "summary": "commaai/openpilot/stargazers",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
+    },
+    {
+      "source": "github",
+      "title": "gofiber/fiber/stargazers",
+      "url": "https://github.com/gofiber/fiber/stargazers",
+      "heat": "385 stars today",
+      "extra": "⚡️ Express inspired web framework written in Go",
+      "summary": "gofiber/fiber/stargazers",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "github",
       "title": "danieldaeschle/rusty-teams/stargazers",
       "url": "https://github.com/danieldaeschle/rusty-teams/stargazers",
-      "heat": "825 stars today",
+      "heat": "670 stars today",
       "extra": "A fast, native Microsoft Teams chat client.",
       "summary": "danieldaeschle/rusty-teams/stargazers",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "fetched_at": "2026-12-18T14:17:43+08:00"
+    },
+    {
+      "source": "github",
+      "title": "google-gemini/gemini-skills/stargazers",
+      "url": "https://github.com/google-gemini/gemini-skills/stargazers",
+      "heat": "265 stars today",
+      "extra": "Skills for the Gemini API, SDK and model/agent interactions",
+      "summary": "google-gemini/gemini-skills/stargazers",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
+    },
+    {
+      "source": "github",
+      "title": "shanraisshan/claude-code-best-practice/stargazers",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice/stargazers",
+      "heat": "1,265 stars today",
+      "extra": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "summary": "shanraisshan/claude-code-best-practice/stargazers",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
+    },
+    {
+      "source": "github",
+      "title": "mattpocock/skills/stargazers",
+      "url": "https://github.com/mattpocock/skills/stargazers",
+      "heat": "1,347 stars today",
+      "extra": "Skills for Real Engineers. Straight from my .agents directory.",
+      "summary": "mattpocock/skills/stargazers",
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     },
     {
       "source": "github",
       "title": "openai/plugins/stargazers",
       "url": "https://github.com/openai/plugins/stargazers",
-      "heat": "620 stars today",
+      "heat": "1,248 stars today",
       "extra": "OpenAI Plugins",
       "summary": "openai/plugins/stargazers",
-      "fetched_at": "2026-12-17T14:54:20+08:00"
+      "fetched_at": "2026-12-18T14:17:43+08:00"
     }
   ]
 }
