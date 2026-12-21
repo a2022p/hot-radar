@@ -1,348 +1,339 @@
 {
-  "generated_at": "2026-12-20T13:55:47+08:00",
+  "generated_at": "2026-12-21T14:56:36+08:00",
   "digest": "今天共收录 20 条热点，详情见下方卡片。",
   "items": [
     {
       "source": "v2ex",
-      "title": "现在还有人使用 vim 吗？",
-      "url": "https://www.v2ex.com/t/1266006",
-      "heat": "16 回复",
-      "extra": "Vim",
-      "summary": "现在还有人使用 vim 吗？",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "title": "鸡胸肉有什么推荐的调料",
+      "url": "https://www.v2ex.com/t/1266196",
+      "heat": "48 回复",
+      "extra": "美酒与美食",
+      "summary": "鸡胸肉有什么推荐的调料",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "v2ex",
-      "title": "astra6.3 是我见过最有人味的模型",
-      "url": "https://www.v2ex.com/t/1265933",
-      "heat": "16 回复",
+      "title": "做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了",
+      "url": "https://www.v2ex.com/t/1266141",
+      "heat": "55 回复",
+      "extra": "分享创造",
+      "summary": "做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
+      "url": "https://www.v2ex.com/t/1266069",
+      "heat": "59 回复",
       "extra": "OpenAI",
-      "summary": "astra6.3 是我见过最有人味的模型",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "summary": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "v2ex",
-      "title": "自建低倍率 AI 中转站 Loomex + 自研桌面 Coding Agent（客户端享 88 折，每日签到/臻享礼遇抽奖）",
-      "url": "https://www.v2ex.com/t/1265915",
-      "heat": "19 回复",
-      "extra": "推广",
-      "summary": "自建低倍率 AI 中转站 Loomex + 自研桌面 Coding Agent（客户端享 88 折，每日签到/臻享礼遇抽奖）",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "各位明早 GPT 重置了，你蹬完了吗？",
-      "url": "https://www.v2ex.com/t/1265931",
-      "heat": "19 回复",
+      "title": "v 佬们觉得 SKydive 怎么样？感觉就是一个炫头。理由如下",
+      "url": "https://www.v2ex.com/t/1266158",
+      "heat": "68 回复",
       "extra": "OpenAI",
-      "summary": "各位明早 GPT 重置了，你蹬完了吗？",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "summary": "v 佬们觉得 SKydive 怎么样？感觉就是一个炫头。理由如下",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "v2ex",
-      "title": "无人检票电影院，是否会成为趋势？",
-      "url": "https://www.v2ex.com/t/1265919",
-      "heat": "20 回复",
-      "extra": "生活",
-      "summary": "无人检票电影院，是否会成为趋势？",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "AlDente 限制充电上限，在 2026 是否仍然有使用价值",
-      "url": "https://www.v2ex.com/t/1265912",
-      "heat": "25 回复",
-      "extra": "Apple",
-      "summary": "AlDente 限制充电上限，在 2026 是否仍然有使用价值",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "各位作为一名 90 年程序员，在当前经济下行情况，应当如何自处和怎么找备选求财之路？",
-      "url": "https://www.v2ex.com/t/1265999",
-      "heat": "25 回复",
+      "title": "找了三个月的工作，发现不止是互联网寒冬 而是互联网冰河时代",
+      "url": "https://www.v2ex.com/t/1266173",
+      "heat": "72 回复",
       "extra": "职场话题",
-      "summary": "各位作为一名 90 年程序员，在当前经济下行情况，应当如何自处和怎么找备选求财之路？",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "summary": "找了三个月的工作，发现不止是互联网寒冬 而是互联网冰河时代",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "v2ex",
-      "title": "有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？",
-      "url": "https://www.v2ex.com/t/1265904",
-      "heat": "27 回复",
-      "extra": "Claude",
-      "summary": "有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "title": "银河定投纳指和买红利低波 ETF 的神，股票也有免 5 的",
+      "url": "https://www.v2ex.com/t/1266150",
+      "heat": "72 回复",
+      "extra": "推广",
+      "summary": "银河定投纳指和买红利低波 ETF 的神，股票也有免 5 的",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "v2ex",
-      "title": "大家跑本地模型吗？",
-      "url": "https://www.v2ex.com/t/1265956",
-      "heat": "37 回复",
-      "extra": "Local LLM",
-      "summary": "大家跑本地模型吗？",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "title": "为什么有人觉得 DeepSeek 行？",
+      "url": "https://www.v2ex.com/t/1266229",
+      "heat": "83 回复",
+      "extra": "问与答",
+      "summary": "为什么有人觉得 DeepSeek 行？",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "哪怕是奔往铁人三项的路上，也要开心的度过，第二个游戏上线，继续前 100 给铜",
+      "url": "https://www.v2ex.com/t/1266151",
+      "heat": "101 回复",
+      "extra": "分享创造",
+      "summary": "哪怕是奔往铁人三项的路上，也要开心的度过，第二个游戏上线，继续前 100 给铜",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "坐在工位上，眼泪止不住",
+      "url": "https://www.v2ex.com/t/1266256",
+      "heat": "144 回复",
+      "extra": "生活",
+      "summary": "坐在工位上，眼泪止不住",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "hackernews",
-      "title": "FLAME: Modified LAME MP3 encoder",
-      "url": "https://github.com/marcoarment/flame",
-      "heat": "163 points",
-      "extra": "65 comments",
-      "summary": "FLAME: Modified LAME MP3 encoder",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "heat": "165 points",
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "heat": "177 points",
       "extra": "68 comments",
-      "summary": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "summary": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "hackernews",
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "heat": "178 points",
-      "extra": "144 comments",
-      "summary": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "heat": "193 points",
+      "extra": "64 comments",
+      "summary": "Anthropic designed Rattle to prevent ML research",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Claudnt: A chatbot that refuses every request",
-      "url": "https://www.daniellitt.com/research-preview/",
-      "heat": "214 points",
-      "extra": "41 comments",
-      "summary": "Claudnt: A chatbot that refuses every request",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "title": "A 17 year old macOS bug",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "heat": "196 points",
+      "extra": "23 comments",
+      "summary": "A 17 year old macOS bug",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Notes from atop the A.I. summit",
-      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-      "heat": "225 points",
-      "extra": "125 comments",
-      "summary": "Notes from atop the A.I. summit",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "title": "Unexpected goal drift during use of an internal model",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "heat": "199 points",
+      "extra": "171 comments",
+      "summary": "Unexpected goal drift during use of an internal model",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "hackernews",
-      "title": "ADHD Simulator",
-      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
-      "heat": "229 points",
-      "extra": "132 comments",
-      "summary": "ADHD Simulator",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "heat": "207 points",
+      "extra": "95 comments",
+      "summary": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "hackernews",
-      "title": "City Wikis could make the internet kinda fun again",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "heat": "234 points",
-      "extra": "68 comments",
-      "summary": "City Wikis could make the internet kinda fun again",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "title": "40C3 – Schedule Calendar",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "heat": "238 points",
+      "extra": "44 comments",
+      "summary": "40C3 – Schedule Calendar",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-      "heat": "264 points",
-      "extra": "131 comments",
-      "summary": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "heat": "390 points",
+      "extra": "75 comments",
+      "summary": "Anthropic to block Claude from being used to pretrain new AI models",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "hackernews",
-      "title": "What code looks like when you're blind",
-      "url": "https://quin.fyi/posts/what-code-looks-like.html",
-      "heat": "289 points",
-      "extra": "38 comments",
-      "summary": "What code looks like when you're blind",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "heat": "413 points",
+      "extra": "49 comments",
+      "summary": "Mistral 5 Architecture Notes",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "hackernews",
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "heat": "328 points",
-      "extra": "297 comments",
-      "summary": "1Password to stop using Linux devices after fake job interview led to breach",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "heat": "436 points",
+      "extra": "198 comments",
+      "summary": "Anthropic's developer backlash has officially broken a GitHub record",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "url": "https://news.ycombinator.com/item?id=50968901",
-      "heat": "558 points",
-      "extra": "104 comments",
-      "summary": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "heat": "493 points",
+      "extra": "1072 comments",
+      "summary": "Ask HN: What are your predictions for 2027?",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Don't pay Claude API rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "heat": "621 points",
-      "extra": "286 comments",
-      "summary": "Don't pay Claude API rates",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "heat": "508 points",
+      "extra": "173 comments",
+      "summary": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "heat": "1290 points",
-      "extra": "414 comments",
-      "summary": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "heat": "637 points",
+      "extra": "174 comments",
+      "summary": "I got a live feed of everyone's Gemini chat titles",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "hackernews",
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "url": "https://github.com/the-shop/mitnc",
-      "heat": "1794 points",
-      "extra": "428 comments",
-      "summary": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "title": "It's already too late",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "heat": "713 points",
+      "extra": "693 comments",
+      "summary": "It's already too late",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "heat": "2232 points",
-      "extra": "762 comments",
-      "summary": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "heat": "1080 points",
+      "extra": "517 comments",
+      "summary": "Goodbye, Anthropic",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "heat": "1514 points",
+      "extra": "615 comments",
+      "summary": "Block Anthropic traffic from your websites",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "github",
-      "title": "HKUDS/Vibe-Trading/stargazers",
-      "url": "https://github.com/HKUDS/Vibe-Trading/stargazers",
-      "heat": "78 stars today",
-      "extra": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "summary": "HKUDS/Vibe-Trading/stargazers",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "title": "debpalash/VoiceStudio/stargazers",
+      "url": "https://github.com/debpalash/VoiceStudio/stargazers",
+      "heat": "659 stars today",
+      "extra": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "summary": "debpalash/VoiceStudio/stargazers",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "github",
-      "title": "google-gemini/gemini-skills/stargazers",
-      "url": "https://github.com/google-gemini/gemini-skills/stargazers",
-      "heat": "464 stars today",
-      "extra": "Skills for the Gemini API, SDK and model/agent interactions",
-      "summary": "google-gemini/gemini-skills/stargazers",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "title": "openhackai/OpenHack/stargazers",
+      "url": "https://github.com/openhackai/OpenHack/stargazers",
+      "heat": "511 stars today",
+      "extra": "The #1 Open Source Pentest Harness",
+      "summary": "openhackai/OpenHack/stargazers",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "github",
       "title": "immich-app/immich/stargazers",
       "url": "https://github.com/immich-app/immich/stargazers",
-      "heat": "165 stars today",
+      "heat": "682 stars today",
       "extra": "High performance self-hosted photo and video management solution.",
       "summary": "immich-app/immich/stargazers",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
-    },
-    {
-      "source": "github",
-      "title": "seemoo-lab/openhaystack/stargazers",
-      "url": "https://github.com/seemoo-lab/openhaystack/stargazers",
-      "heat": "128 stars today",
-      "extra": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
-      "summary": "seemoo-lab/openhaystack/stargazers",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
-    },
-    {
-      "source": "github",
-      "title": "0x4m4/hexstrike-ai/stargazers",
-      "url": "https://github.com/0x4m4/hexstrike-ai/stargazers",
-      "heat": "299 stars today",
-      "extra": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "summary": "0x4m4/hexstrike-ai/stargazers",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
-    },
-    {
-      "source": "github",
-      "title": "antirez/ds4/stargazers",
-      "url": "https://github.com/antirez/ds4/stargazers",
-      "heat": "77 stars today",
-      "extra": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-      "summary": "antirez/ds4/stargazers",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
-    },
-    {
-      "source": "github",
-      "title": "NVIDIA/physicsnemo/stargazers",
-      "url": "https://github.com/NVIDIA/physicsnemo/stargazers",
-      "heat": "304 stars today",
-      "extra": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-      "summary": "NVIDIA/physicsnemo/stargazers",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "github",
       "title": "fastrepl/anarlog/stargazers",
       "url": "https://github.com/fastrepl/anarlog/stargazers",
-      "heat": "595 stars today",
+      "heat": "533 stars today",
       "extra": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "summary": "fastrepl/anarlog/stargazers",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "github",
-      "title": "commaai/openpilot/stargazers",
-      "url": "https://github.com/commaai/openpilot/stargazers",
-      "heat": "382 stars today",
-      "extra": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "summary": "commaai/openpilot/stargazers",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "title": "SnailSploit/Claude-Red/stargazers",
+      "url": "https://github.com/SnailSploit/Claude-Red/stargazers",
+      "heat": "188 stars today",
+      "extra": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "summary": "SnailSploit/Claude-Red/stargazers",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "github",
-      "title": "mattpocock/skills/stargazers",
-      "url": "https://github.com/mattpocock/skills/stargazers",
-      "heat": "1,170 stars today",
-      "extra": "Skills for Real Engineers. Straight from my .agents directory.",
-      "summary": "mattpocock/skills/stargazers",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
-    },
-    {
-      "source": "github",
-      "title": "HiveForensics-AI/knolo-core/stargazers",
-      "url": "https://github.com/HiveForensics-AI/knolo-core/stargazers",
-      "heat": "21 stars today",
-      "extra": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "summary": "HiveForensics-AI/knolo-core/stargazers",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "title": "google-research/harness2/stargazers",
+      "url": "https://github.com/google-research/harness2/stargazers",
+      "heat": "352 stars today",
+      "extra": "",
+      "summary": "google-research/harness2/stargazers",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "github",
       "title": "sickn33/agentic-awesome-skills/stargazers",
       "url": "https://github.com/sickn33/agentic-awesome-skills/stargazers",
-      "heat": "91 stars today",
+      "heat": "613 stars today",
       "extra": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "summary": "sickn33/agentic-awesome-skills/stargazers",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "fetched_at": "2026-12-21T14:56:35+08:00"
+    },
+    {
+      "source": "github",
+      "title": "antirez/ds4/stargazers",
+      "url": "https://github.com/antirez/ds4/stargazers",
+      "heat": "202 stars today",
+      "extra": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "summary": "antirez/ds4/stargazers",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
+    },
+    {
+      "source": "github",
+      "title": "1jehuang/jcode/stargazers",
+      "url": "https://github.com/1jehuang/jcode/stargazers",
+      "heat": "180 stars today",
+      "extra": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "summary": "1jehuang/jcode/stargazers",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
+    },
+    {
+      "source": "github",
+      "title": "ag-ui-protocol/ag-ui/stargazers",
+      "url": "https://github.com/ag-ui-protocol/ag-ui/stargazers",
+      "heat": "57 stars today",
+      "extra": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "summary": "ag-ui-protocol/ag-ui/stargazers",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "github",
       "title": "Leonxlnx/cinetic/stargazers",
       "url": "https://github.com/Leonxlnx/cinetic/stargazers",
-      "heat": "1,319 stars today",
+      "heat": "1,369 stars today",
       "extra": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "summary": "Leonxlnx/cinetic/stargazers",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "fetched_at": "2026-12-21T14:56:35+08:00"
+    },
+    {
+      "source": "github",
+      "title": "HiveForensics-AI/knolo-core/stargazers",
+      "url": "https://github.com/HiveForensics-AI/knolo-core/stargazers",
+      "heat": "327 stars today",
+      "extra": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "summary": "HiveForensics-AI/knolo-core/stargazers",
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     },
     {
       "source": "github",
       "title": "google/GNM/stargazers",
       "url": "https://github.com/google/GNM/stargazers",
-      "heat": "351 stars today",
+      "heat": "1,240 stars today",
       "extra": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "summary": "google/GNM/stargazers",
-      "fetched_at": "2026-12-20T13:55:45+08:00"
+      "fetched_at": "2026-12-21T14:56:35+08:00"
     }
   ]
 }
