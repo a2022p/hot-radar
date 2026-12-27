@@ -1,339 +1,348 @@
 {
-  "generated_at": "2026-12-26T14:59:59+08:00",
+  "generated_at": "2026-12-27T14:53:12+08:00",
   "digest": "今天共收录 20 条热点，详情见下方卡片。",
   "items": [
     {
       "source": "v2ex",
-      "title": "2027 年 anthropic 的结局会是怎么样？",
-      "url": "https://www.v2ex.com/t/1267759",
-      "heat": "24 回复",
-      "extra": "Claude",
-      "summary": "2027 年 anthropic 的结局会是怎么样？",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "一加 6T，海鲜市场很便宜啊，买来刷机玩有坑吗",
-      "url": "https://www.v2ex.com/t/1267733",
-      "heat": "24 回复",
-      "extra": "问与答",
-      "summary": "一加 6T，海鲜市场很便宜啊，买来刷机玩有坑吗",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "zed 内存占用明明比 VSCode 更高，怎么就是轻量级呢？",
-      "url": "https://www.v2ex.com/t/1267730",
-      "heat": "29 回复",
-      "extra": "程序员",
-      "summary": "zed 内存占用明明比 VSCode 更高，怎么就是轻量级呢？",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "被 OpenAI Skydive 震撼到了，明年又一批人失业也许不是危言耸听",
-      "url": "https://www.v2ex.com/t/1267653",
-      "heat": "34 回复",
+      "title": "用 Astra 把家里长辈的 2 小时方言采访剪成了 5 分钟",
+      "url": "https://www.v2ex.com/t/1267815",
+      "heat": "18 回复",
       "extra": "OpenAI",
-      "summary": "被 OpenAI Skydive 震撼到了，明年又一批人失业也许不是危言耸听",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
+      "summary": "用 Astra 把家里长辈的 2 小时方言采访剪成了 5 分钟",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
     },
     {
       "source": "v2ex",
-      "title": "做了一个工位养生 app。送码",
-      "url": "https://www.v2ex.com/t/1267623",
-      "heat": "35 回复",
-      "extra": "分享创造",
-      "summary": "做了一个工位养生 app。送码",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
+      "title": "国内 AI 近几个月好像发展比较缓慢",
+      "url": "https://www.v2ex.com/t/1267906",
+      "heat": "21 回复",
+      "extra": "问与答",
+      "summary": "国内 AI 近几个月好像发展比较缓慢",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
     },
     {
       "source": "v2ex",
-      "title": "公司 All in AI 后，一切变得光怪陆离。",
-      "url": "https://www.v2ex.com/t/1267622",
-      "heat": "37 回复",
-      "extra": "职场话题",
-      "summary": "公司 All in AI 后，一切变得光怪陆离。",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
+      "title": "现在感觉车漆被磕碰越来越多了",
+      "url": "https://www.v2ex.com/t/1267890",
+      "heat": "21 回复",
+      "extra": "汽车",
+      "summary": "现在感觉车漆被磕碰越来越多了",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
     },
     {
       "source": "v2ex",
-      "title": "抛弃 Electron，拥抱 Rust：我给 Windows 写了一款类 Infuse 的原生 4K HDR 播放器（送 15 枚终身 Pro 码）",
-      "url": "https://www.v2ex.com/t/1267747",
-      "heat": "39 回复",
-      "extra": "分享创造",
-      "summary": "抛弃 Electron，拥抱 Rust：我给 Windows 写了一款类 Infuse 的原生 4K HDR 播放器（送 15 枚终身 Pro 码）",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
+      "title": "Tibo，gpt 明天还能再来一次重置吗",
+      "url": "https://www.v2ex.com/t/1267889",
+      "heat": "22 回复",
+      "extra": "OpenAI",
+      "summary": "Tibo，gpt 明天还能再来一次重置吗",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
     },
     {
       "source": "v2ex",
-      "title": "我的视频播放器 Vidzer 正式上架 Google Play 了，支持 Emby，Plex，NAS 等，送波码",
-      "url": "https://www.v2ex.com/t/1267636",
-      "heat": "68 回复",
-      "extra": "分享创造",
-      "summary": "我的视频播放器 Vidzer 正式上架 Google Play 了，支持 Emby，Plex，NAS 等，送波码",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
+      "title": "deepseek harness 越开发问题越多",
+      "url": "https://www.v2ex.com/t/1267866",
+      "heat": "27 回复",
+      "extra": "Local LLM",
+      "summary": "deepseek harness 越开发问题越多",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "谁再说中国没有纳税人概念的就跟他急",
+      "url": "https://www.v2ex.com/t/1267887",
+      "heat": "34 回复",
+      "extra": "分享发现",
+      "summary": "谁再说中国没有纳税人概念的就跟他急",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "0.006 一张的 gpt-image 生图大家需要吗",
+      "url": "https://www.v2ex.com/t/1267861",
+      "heat": "38 回复",
+      "extra": "推广",
+      "summary": "0.006 一张的 gpt-image 生图大家需要吗",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "AI 时代的暴论：大专生+AI > 985",
+      "url": "https://www.v2ex.com/t/1267806",
+      "heat": "67 回复",
+      "extra": "分享发现",
+      "summary": "AI 时代的暴论：大专生+AI > 985",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+      "url": "https://osaidefense.org/",
+      "heat": "57 points",
+      "extra": "7 comments",
+      "summary": "OSAI Defense: AI You Control, Not AI That Controls You",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "Why milk comes in bags in parts of Canada (2020)",
+      "url": "https://www.cbc.ca/radio/costofliving/we-answer-your-burning-questions-about-things-like-milk-bags-tariffs-condo-insurance-and-printer-cartridges-1.5409407/here-s-why-milk-comes-in-bags-in-parts-of-canada-1.5409420",
+      "heat": "61 points",
+      "extra": "114 comments",
+      "summary": "Why milk comes in bags in parts of Canada (2020)",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "Rethinking the Linux desktop as a terminal multiplexer",
+      "url": "https://ratspace.io/",
+      "heat": "63 points",
+      "extra": "28 comments",
+      "summary": "Rethinking the Linux desktop as a terminal multiplexer",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "heat": "147 points",
+      "extra": "36 comments",
+      "summary": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "We Built the Saturn V",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
       "heat": "158 points",
-      "extra": "57 comments",
-      "summary": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
+      "extra": "51 comments",
+      "summary": "We Built the Saturn V",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
     },
     {
       "source": "hackernews",
-      "title": "A proposal for a new KDE design system",
-      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-      "heat": "159 points",
-      "extra": "88 comments",
-      "summary": "A proposal for a new KDE design system",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "url": "https://ukpirateradio.co.uk/",
+      "heat": "170 points",
+      "extra": "50 comments",
+      "summary": "UK Pirate Radio – Archive of British pirate radio stations",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "heat": "161 points",
-      "extra": "17 comments",
-      "summary": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
+      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+      "url": "https://github.com/bazelbuild/bazel/issues/32824",
+      "heat": "174 points",
+      "extra": "32 comments",
+      "summary": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "heat": "164 points",
-      "extra": "102 comments",
-      "summary": "Evil Attractor States in LLMs",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "heat": "177 points",
+      "extra": "80 comments",
+      "summary": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Challenging projects every programmer should try (2019)",
-      "url": "https://austinhenley.com/blog/challengingprojects.html",
-      "heat": "167 points",
-      "extra": "85 comments",
-      "summary": "Challenging projects every programmer should try (2019)",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "heat": "179 points",
+      "extra": "10 comments",
+      "summary": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
     },
     {
       "source": "hackernews",
-      "title": "C-Portify: USB-B to USB-C conversion kit",
-      "url": "https://github.com/1c3d1v3r/C-Portify",
-      "heat": "187 points",
-      "extra": "46 comments",
-      "summary": "C-Portify: USB-B to USB-C conversion kit",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "heat": "211 points",
+      "extra": "54 comments",
+      "summary": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
     },
     {
       "source": "hackernews",
-      "title": "End of an Era",
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "heat": "249 points",
-      "extra": "220 comments",
-      "summary": "End of an Era",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
+      "title": "Roughly Here: Finds where you are from network delay alone",
+      "url": "https://roughlyhere.com/",
+      "heat": "269 points",
+      "extra": "115 comments",
+      "summary": "Roughly Here: Finds where you are from network delay alone",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "heat": "288 points",
-      "extra": "197 comments",
-      "summary": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "heat": "301 points",
+      "extra": "73 comments",
+      "summary": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "heat": "315 points",
-      "extra": "194 comments",
-      "summary": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "heat": "351 points",
+      "extra": "369 comments",
+      "summary": "The bitter lesson of biology: Compute doesn’t always win",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51053147",
-      "heat": "315 points",
-      "extra": "527 comments",
-      "summary": "Ask HN: What fiction books have you been reading in 2026?",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "heat": "945 points",
+      "extra": "383 comments",
+      "summary": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/",
-      "heat": "339 points",
-      "extra": "118 comments",
-      "summary": "Inference Cooperative",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "Found a backdoor on my NixOS laptop",
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "heat": "558 points",
-      "extra": "451 comments",
-      "summary": "Found a backdoor on my NixOS laptop",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "The Grug Brained Developer (2022)",
-      "url": "https://grugbrain.dev/",
-      "heat": "624 points",
-      "extra": "199 comments",
-      "summary": "The Grug Brained Developer (2022)",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "Freenet 1.0",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "heat": "950 points",
-      "extra": "325 comments",
-      "summary": "Freenet 1.0",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "heat": "1912 points",
-      "extra": "692 comments",
-      "summary": "Open-source AI backers are organizing for a Washington fight",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "heat": "1576 points",
+      "extra": "1110 comments",
+      "summary": "Tell HN: Everyone is building something and no one is using anything",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
     },
     {
       "source": "github",
-      "title": "pingdotgg/t3code/stargazers",
-      "url": "https://github.com/pingdotgg/t3code/stargazers",
-      "heat": "1,281 stars today",
-      "extra": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "summary": "pingdotgg/t3code/stargazers",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
+      "title": "agegr/pi-web/stargazers",
+      "url": "https://github.com/agegr/pi-web/stargazers",
+      "heat": "157 stars today",
+      "extra": "Web UI for the pi coding agent",
+      "summary": "agegr/pi-web/stargazers",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
     },
     {
       "source": "github",
-      "title": "0x0funky/agent-sprite-forge/stargazers",
-      "url": "https://github.com/0x0funky/agent-sprite-forge/stargazers",
-      "heat": "142 stars today",
-      "extra": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "summary": "0x0funky/agent-sprite-forge/stargazers",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
+      "title": "opendatalab/MinerU/stargazers",
+      "url": "https://github.com/opendatalab/MinerU/stargazers",
+      "heat": "71 stars today",
+      "extra": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "summary": "opendatalab/MinerU/stargazers",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
     },
     {
       "source": "github",
-      "title": "BerriAI/litellm/stargazers",
-      "url": "https://github.com/BerriAI/litellm/stargazers",
-      "heat": "271 stars today",
-      "extra": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-      "summary": "BerriAI/litellm/stargazers",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
+      "title": "RxinnotRstar/Rxinns-video-museum/stargazers",
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum/stargazers",
+      "heat": "930 stars today",
+      "extra": "收录某些奇怪的视频。",
+      "summary": "RxinnotRstar/Rxinns-video-museum/stargazers",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
     },
     {
       "source": "github",
-      "title": "thesysdev/openui/stargazers",
-      "url": "https://github.com/thesysdev/openui/stargazers",
-      "heat": "354 stars today",
-      "extra": "The Open Standard for Generative UI",
-      "summary": "thesysdev/openui/stargazers",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
+      "title": "meta/astryx/stargazers",
+      "url": "https://github.com/meta/astryx/stargazers",
+      "heat": "183 stars today",
+      "extra": "An open source design system that's fully customizable and agent ready",
+      "summary": "meta/astryx/stargazers",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
     },
     {
       "source": "github",
-      "title": "armanlife/arman-vpn-client/stargazers",
-      "url": "https://github.com/armanlife/arman-vpn-client/stargazers",
-      "heat": "340 stars today",
-      "extra": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
-      "summary": "armanlife/arman-vpn-client/stargazers",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
+      "title": "sergebulaev/linkedin-skills/stargazers",
+      "url": "https://github.com/sergebulaev/linkedin-skills/stargazers",
+      "heat": "71 stars today",
+      "extra": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "summary": "sergebulaev/linkedin-skills/stargazers",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
     },
     {
       "source": "github",
-      "title": "pydantic/monty/stargazers",
-      "url": "https://github.com/pydantic/monty/stargazers",
-      "heat": "294 stars today",
-      "extra": "A secure Python sandbox, written in Rust, for code written by AI.",
-      "summary": "pydantic/monty/stargazers",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
-    },
-    {
-      "source": "github",
-      "title": "ccch1mneyyy/dsh-TUI/stargazers",
-      "url": "https://github.com/ccch1mneyyy/dsh-TUI/stargazers",
-      "heat": "83 stars today",
-      "extra": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
-      "summary": "ccch1mneyyy/dsh-TUI/stargazers",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
-    },
-    {
-      "source": "github",
-      "title": "Gamer92000/echo-dot-assist/stargazers",
-      "url": "https://github.com/Gamer92000/echo-dot-assist/stargazers",
-      "heat": "281 stars today",
-      "extra": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-      "summary": "Gamer92000/echo-dot-assist/stargazers",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
-    },
-    {
-      "source": "github",
-      "title": "kalil0321/reverse-api-engineer/stargazers",
-      "url": "https://github.com/kalil0321/reverse-api-engineer/stargazers",
-      "heat": "1,504 stars today",
-      "extra": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "summary": "kalil0321/reverse-api-engineer/stargazers",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
-    },
-    {
-      "source": "github",
-      "title": "nextlevelbuilder/ui-ux-pro-max-skill/stargazers",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/stargazers",
-      "heat": "1,962 stars today",
-      "extra": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "summary": "nextlevelbuilder/ui-ux-pro-max-skill/stargazers",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
-    },
-    {
-      "source": "github",
-      "title": "mlflow/mlflow/stargazers",
-      "url": "https://github.com/mlflow/mlflow/stargazers",
-      "heat": "69 stars today",
-      "extra": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "summary": "mlflow/mlflow/stargazers",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
-    },
-    {
-      "source": "github",
-      "title": "alibaba/open-code-review/stargazers",
-      "url": "https://github.com/alibaba/open-code-review/stargazers",
-      "heat": "469 stars today",
-      "extra": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "summary": "alibaba/open-code-review/stargazers",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
+      "title": "future-agi/future-agi/stargazers",
+      "url": "https://github.com/future-agi/future-agi/stargazers",
+      "heat": "906 stars today",
+      "extra": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "summary": "future-agi/future-agi/stargazers",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
     },
     {
       "source": "github",
       "title": "google-gemini/demolab/stargazers",
       "url": "https://github.com/google-gemini/demolab/stargazers",
-      "heat": "870 stars today",
+      "heat": "740 stars today",
       "extra": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "summary": "google-gemini/demolab/stargazers",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
+      "fetched_at": "2026-12-27T14:53:10+08:00"
     },
     {
       "source": "github",
-      "title": "ccch1mneyyy/dsh-Go/stargazers",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go/stargazers",
-      "heat": "2,375 stars today",
-      "extra": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "summary": "ccch1mneyyy/dsh-Go/stargazers",
-      "fetched_at": "2026-12-26T14:59:58+08:00"
+      "title": "alibaba/open-code-review/stargazers",
+      "url": "https://github.com/alibaba/open-code-review/stargazers",
+      "heat": "433 stars today",
+      "extra": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "summary": "alibaba/open-code-review/stargazers",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
+    },
+    {
+      "source": "github",
+      "title": "thesysdev/openui/stargazers",
+      "url": "https://github.com/thesysdev/openui/stargazers",
+      "heat": "938 stars today",
+      "extra": "The Open Standard for Generative UI",
+      "summary": "thesysdev/openui/stargazers",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
+    },
+    {
+      "source": "github",
+      "title": "anthropics/claude-code-action/stargazers",
+      "url": "https://github.com/anthropics/claude-code-action/stargazers",
+      "heat": "253 stars today",
+      "extra": "",
+      "summary": "anthropics/claude-code-action/stargazers",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
+    },
+    {
+      "source": "github",
+      "title": "kalil0321/reverse-api-engineer/stargazers",
+      "url": "https://github.com/kalil0321/reverse-api-engineer/stargazers",
+      "heat": "1,380 stars today",
+      "extra": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "summary": "kalil0321/reverse-api-engineer/stargazers",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
+    },
+    {
+      "source": "github",
+      "title": "google/or-tools/stargazers",
+      "url": "https://github.com/google/or-tools/stargazers",
+      "heat": "207 stars today",
+      "extra": "Google's Operations Research tools:",
+      "summary": "google/or-tools/stargazers",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
+    },
+    {
+      "source": "github",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill/stargazers",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/stargazers",
+      "heat": "1,299 stars today",
+      "extra": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "summary": "nextlevelbuilder/ui-ux-pro-max-skill/stargazers",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
+    },
+    {
+      "source": "github",
+      "title": "0x0funky/agent-sprite-forge/stargazers",
+      "url": "https://github.com/0x0funky/agent-sprite-forge/stargazers",
+      "heat": "512 stars today",
+      "extra": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "summary": "0x0funky/agent-sprite-forge/stargazers",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
+    },
+    {
+      "source": "github",
+      "title": "Thysrael/Horizon/stargazers",
+      "url": "https://github.com/Thysrael/Horizon/stargazers",
+      "heat": "1,276 stars today",
+      "extra": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "summary": "Thysrael/Horizon/stargazers",
+      "fetched_at": "2026-12-27T14:53:10+08:00"
     }
   ]
 }
