@@ -1,348 +1,330 @@
 {
-  "generated_at": "2026-12-28T15:47:11+08:00",
+  "generated_at": "2026-12-29T15:55:02+08:00",
   "digest": "今天共收录 20 条热点，详情见下方卡片。",
   "items": [
     {
       "source": "v2ex",
-      "title": "请问给父母买手机有推荐的吗？2500 左右",
-      "url": "https://www.v2ex.com/t/1268056",
+      "title": "大家元旦小长假，打算怎么过呀？",
+      "url": "https://www.v2ex.com/t/1268349",
       "heat": "49 回复",
-      "extra": "问与答",
-      "summary": "请问给父母买手机有推荐的吗？2500 左右",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "重复暴论：AI 真正让 Linux 桌面好用了",
-      "url": "https://www.v2ex.com/t/1267985",
-      "heat": "49 回复",
-      "extra": "Linux",
-      "summary": "重复暴论：AI 真正让 Linux 桌面好用了",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "现在还有纯人工写的技术文章 blog 吗",
-      "url": "https://www.v2ex.com/t/1268063",
-      "heat": "61 回复",
-      "extra": "程序员",
-      "summary": "现在还有纯人工写的技术文章 blog 吗",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "其实对开发岗位而言，记考勤没有任何意义",
-      "url": "https://www.v2ex.com/t/1267962",
-      "heat": "65 回复",
-      "extra": "职场话题",
-      "summary": "其实对开发岗位而言，记考勤没有任何意义",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "百度外包岗位是否考虑入职？",
-      "url": "https://www.v2ex.com/t/1268093",
-      "heat": "66 回复",
-      "extra": "职场话题",
-      "summary": "百度外包岗位是否考虑入职？",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "大睡理论，你们相信吗",
-      "url": "https://www.v2ex.com/t/1268009",
-      "heat": "67 回复",
-      "extra": "问与答",
-      "summary": "大睡理论，你们相信吗",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "忍无可忍，无法沟通，求整治楼上吵闹手段",
-      "url": "https://www.v2ex.com/t/1268069",
-      "heat": "81 回复",
       "extra": "生活",
-      "summary": "忍无可忍，无法沟通，求整治楼上吵闹手段",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
+      "summary": "大家元旦小长假，打算怎么过呀？",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
     },
     {
       "source": "v2ex",
-      "title": "36 岁程序员，远程开发，认真找对象（男找女）",
-      "url": "https://www.v2ex.com/t/1267965",
-      "heat": "86 回复",
-      "extra": "相亲",
-      "summary": "36 岁程序员，远程开发，认真找对象（男找女）",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
+      "title": "我这个需求是买 macbook air 好还是 pro 好",
+      "url": "https://www.v2ex.com/t/1268254",
+      "heat": "50 回复",
+      "extra": "MacBook Pro",
+      "summary": "我这个需求是买 macbook air 好还是 pro 好",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
     },
     {
       "source": "v2ex",
-      "title": "假如明天就要失业，接下来有什么打算？",
-      "url": "https://www.v2ex.com/t/1268033",
-      "heat": "88 回复",
+      "title": "A/ 在其 claude desktop 中植入过木马模块: umber-finch.bin",
+      "url": "https://www.v2ex.com/t/1268337",
+      "heat": "54 回复",
+      "extra": "Claude",
+      "summary": "A/ 在其 claude desktop 中植入过木马模块: umber-finch.bin",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "北京 35+ 前端被裁后的下篇",
+      "url": "https://www.v2ex.com/t/1268403",
+      "heat": "64 回复",
       "extra": "职场话题",
-      "summary": "假如明天就要失业，接下来有什么打算？",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
+      "summary": "北京 35+ 前端被裁后的下篇",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
     },
     {
       "source": "v2ex",
-      "title": "赶在 2026 的尾巴,签署了无限期合同.",
-      "url": "https://www.v2ex.com/t/1268041",
-      "heat": "113 回复",
+      "title": "花了半年做了个浏览器本地编辑 PDF 的工具，送 20 个终身 License",
+      "url": "https://www.v2ex.com/t/1268435",
+      "heat": "68 回复",
+      "extra": "分享创造",
+      "summary": "花了半年做了个浏览器本地编辑 PDF 的工具，送 20 个终身 License",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "媳妇想带其他家的孩子和自家的孩子,晚上在家辅导他们作业，没有费用的那种，这正常吗",
+      "url": "https://www.v2ex.com/t/1268360",
+      "heat": "70 回复",
+      "extra": "生活",
+      "summary": "媳妇想带其他家的孩子和自家的孩子,晚上在家辅导他们作业，没有费用的那种，这正常吗",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "女朋友多次与前任越界，为什么还愿意继续这段感情？",
+      "url": "https://www.v2ex.com/t/1268408",
+      "heat": "141 回复",
+      "extra": "情感问题",
+      "summary": "女朋友多次与前任越界，为什么还愿意继续这段感情？",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "我活着就是悲剧",
+      "url": "https://www.v2ex.com/t/1268398",
+      "heat": "154 回复",
+      "extra": "生活",
+      "summary": "我活着就是悲剧",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "今年以来，你们都替换了哪些 app？我先来",
+      "url": "https://www.v2ex.com/t/1268246",
+      "heat": "157 回复",
+      "extra": "程序员",
+      "summary": "今年以来，你们都替换了哪些 app？我先来",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "又被裁了，烦死个熊人",
+      "url": "https://www.v2ex.com/t/1268362",
+      "heat": "166 回复",
       "extra": "职场话题",
-      "summary": "赶在 2026 的尾巴,签署了无限期合同.",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
+      "summary": "又被裁了，烦死个熊人",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
     },
     {
       "source": "hackernews",
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "heat": "113 points",
-      "extra": "63 comments",
-      "summary": "AI in 2050: Three obsessions and a utopia",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
+      "heat": "169 points",
+      "extra": "77 comments",
+      "summary": "OpenRouter for Uncensored Models",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Why people don't use RSS readers",
-      "url": "https://dynomight.net/feed-readers/",
-      "heat": "119 points",
-      "extra": "53 comments",
-      "summary": "Why people don't use RSS readers",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
+      "title": "Mosquito biting preferences at a large music festival",
+      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+      "heat": "176 points",
+      "extra": "99 comments",
+      "summary": "Mosquito biting preferences at a large music festival",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "url": "https://status.ansible.community",
-      "heat": "130 points",
-      "extra": "49 comments",
-      "summary": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
+      "title": "Humane",
+      "url": "https://www.yanirnulman.com/humane",
+      "heat": "181 points",
+      "extra": "71 comments",
+      "summary": "Humane",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Everything I know about arithmetic tensor geometry",
-      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-      "heat": "156 points",
-      "extra": "42 comments",
-      "summary": "Everything I know about arithmetic tensor geometry",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "heat": "192 points",
+      "extra": "39 comments",
+      "summary": "The recovery of the Morris Worm's original source code, after 38 years",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Writing Leads to Thinking",
-      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-      "heat": "242 points",
-      "extra": "63 comments",
-      "summary": "Writing Leads to Thinking",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "title": "QBasically",
+      "url": "https://www.qbasically.com/",
       "heat": "255 points",
+      "extra": "99 comments",
+      "summary": "QBasically",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "heat": "275 points",
+      "extra": "139 comments",
+      "summary": "Every \"rogue AI\" incident was prompted to go rogue",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "heat": "425 points",
       "extra": "122 comments",
-      "summary": "Model_Citizens: 40th Chaos Communication Congress",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
+      "summary": "What will enter the public domain in 2027?",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-      "heat": "283 points",
-      "extra": "251 comments",
-      "summary": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "heat": "442 points",
+      "extra": "303 comments",
+      "summary": "Removing a fraud prevention test from Claude",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "url": "https://tinyapps.org/",
-      "heat": "372 points",
-      "extra": "79 comments",
-      "summary": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "heat": "510 points",
+      "extra": "260 comments",
+      "summary": "The Mind of a DeepSeek Engineer",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "heat": "400 points",
-      "extra": "308 comments",
-      "summary": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "heat": "540 points",
+      "extra": "139 comments",
+      "summary": "Major breach of Ansible's official registry",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
     },
     {
       "source": "hackernews",
-      "title": "M4 Max on Linux: up to 2.8× the battery life",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "heat": "412 points",
-      "extra": "223 comments",
-      "summary": "M4 Max on Linux: up to 2.8× the battery life",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "heat": "756 points",
+      "extra": "359 comments",
+      "summary": "Linux man-pages are no longer maintained due to lack of funding",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Asahi Linux Progress Linux 7.4",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "heat": "499 points",
-      "extra": "197 comments",
-      "summary": "Asahi Linux Progress Linux 7.4",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "heat": "791 points",
+      "extra": "136 comments",
+      "summary": "Claymation with Three.js",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
     },
     {
       "source": "hackernews",
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "heat": "547 points",
-      "extra": "98 comments",
-      "summary": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "heat": "909 points",
+      "extra": "316 comments",
+      "summary": "Check if Claude Desktop's hidden device check ran on your computer",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
     },
     {
       "source": "hackernews",
-      "title": "New Collision Attacks on SHA-512",
-      "url": "https://eprint.iacr.org/2026/3595",
-      "heat": "596 points",
-      "extra": "177 comments",
-      "summary": "New Collision Attacks on SHA-512",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
+      "title": "US launches airstrikes on Cuba",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "heat": "1022 points",
+      "extra": "2156 comments",
+      "summary": "US launches airstrikes on Cuba",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "heat": "1034 points",
-      "extra": "296 comments",
-      "summary": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "Pulling up the ladder, locking down the future",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "heat": "1375 points",
-      "extra": "595 comments",
-      "summary": "Pulling up the ladder, locking down the future",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
-    },
-    {
-      "source": "github",
-      "title": "NVIDIA/warp/stargazers",
-      "url": "https://github.com/NVIDIA/warp/stargazers",
-      "heat": "230 stars today",
-      "extra": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "summary": "NVIDIA/warp/stargazers",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
-    },
-    {
-      "source": "github",
-      "title": "lusor-ai/lusor/stargazers",
-      "url": "https://github.com/lusor-ai/lusor/stargazers",
-      "heat": "58 stars today",
-      "extra": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-      "summary": "lusor-ai/lusor/stargazers",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
-    },
-    {
-      "source": "github",
-      "title": "agegr/pi-web/stargazers",
-      "url": "https://github.com/agegr/pi-web/stargazers",
-      "heat": "200 stars today",
-      "extra": "Web UI for the pi coding agent",
-      "summary": "agegr/pi-web/stargazers",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
-    },
-    {
-      "source": "github",
-      "title": "HeyPuter/everything/stargazers",
-      "url": "https://github.com/HeyPuter/everything/stargazers",
-      "heat": "1,529 stars today",
-      "extra": "We're rebuilding and open-sourcing the world’s software from scratch.",
-      "summary": "HeyPuter/everything/stargazers",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
-    },
-    {
-      "source": "github",
-      "title": "yushui2022/Moltskin-Browser/stargazers",
-      "url": "https://github.com/yushui2022/Moltskin-Browser/stargazers",
-      "heat": "227 stars today",
-      "extra": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "summary": "yushui2022/Moltskin-Browser/stargazers",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
-    },
-    {
-      "source": "github",
-      "title": "openai/whisper/stargazers",
-      "url": "https://github.com/openai/whisper/stargazers",
-      "heat": "204 stars today",
-      "extra": "Robust Speech Recognition via Large-Scale Weak Supervision",
-      "summary": "openai/whisper/stargazers",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
-    },
-    {
-      "source": "github",
-      "title": "google-gemini/demolab/stargazers",
-      "url": "https://github.com/google-gemini/demolab/stargazers",
-      "heat": "504 stars today",
-      "extra": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "summary": "google-gemini/demolab/stargazers",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
-    },
-    {
-      "source": "github",
-      "title": "opendatalab/MinerU/stargazers",
-      "url": "https://github.com/opendatalab/MinerU/stargazers",
-      "heat": "963 stars today",
-      "extra": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "summary": "opendatalab/MinerU/stargazers",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
-    },
-    {
-      "source": "github",
-      "title": "google/or-tools/stargazers",
-      "url": "https://github.com/google/or-tools/stargazers",
-      "heat": "649 stars today",
-      "extra": "Google's Operations Research tools:",
-      "summary": "google/or-tools/stargazers",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "heat": "1605 points",
+      "extra": "360 comments",
+      "summary": "Time to DeClaude",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
     },
     {
       "source": "github",
       "title": "sergebulaev/linkedin-skills/stargazers",
       "url": "https://github.com/sergebulaev/linkedin-skills/stargazers",
-      "heat": "675 stars today",
+      "heat": "910 stars today",
       "extra": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "summary": "sergebulaev/linkedin-skills/stargazers",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
+      "fetched_at": "2026-12-29T15:55:00+08:00"
+    },
+    {
+      "source": "github",
+      "title": "opendatalab/MinerU/stargazers",
+      "url": "https://github.com/opendatalab/MinerU/stargazers",
+      "heat": "1,071 stars today",
+      "extra": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "summary": "opendatalab/MinerU/stargazers",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
     },
     {
       "source": "github",
       "title": "Panniantong/Agent-Reach/stargazers",
       "url": "https://github.com/Panniantong/Agent-Reach/stargazers",
-      "heat": "1,913 stars today",
+      "heat": "2,232 stars today",
       "extra": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "summary": "Panniantong/Agent-Reach/stargazers",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
+      "fetched_at": "2026-12-29T15:55:00+08:00"
     },
     {
       "source": "github",
-      "title": "0x0funky/agent-sprite-forge/stargazers",
-      "url": "https://github.com/0x0funky/agent-sprite-forge/stargazers",
-      "heat": "770 stars today",
-      "extra": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "summary": "0x0funky/agent-sprite-forge/stargazers",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
+      "title": "yushui2022/Moltskin-Browser/stargazers",
+      "url": "https://github.com/yushui2022/Moltskin-Browser/stargazers",
+      "heat": "532 stars today",
+      "extra": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "summary": "yushui2022/Moltskin-Browser/stargazers",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
+    },
+    {
+      "source": "github",
+      "title": "google/or-tools/stargazers",
+      "url": "https://github.com/google/or-tools/stargazers",
+      "heat": "605 stars today",
+      "extra": "Google's Operations Research tools:",
+      "summary": "google/or-tools/stargazers",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
+    },
+    {
+      "source": "github",
+      "title": "lusor-ai/lusor/stargazers",
+      "url": "https://github.com/lusor-ai/lusor/stargazers",
+      "heat": "920 stars today",
+      "extra": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "summary": "lusor-ai/lusor/stargazers",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
+    },
+    {
+      "source": "github",
+      "title": "NVIDIA/warp/stargazers",
+      "url": "https://github.com/NVIDIA/warp/stargazers",
+      "heat": "680 stars today",
+      "extra": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "summary": "NVIDIA/warp/stargazers",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
+    },
+    {
+      "source": "github",
+      "title": "BitterSecurity/Decepticon/stargazers",
+      "url": "https://github.com/BitterSecurity/Decepticon/stargazers",
+      "heat": "1,546 stars today",
+      "extra": "Autonomous Hacking Agent for Red Team",
+      "summary": "BitterSecurity/Decepticon/stargazers",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
+    },
+    {
+      "source": "github",
+      "title": "thisnick/agent-wechat/stargazers",
+      "url": "https://github.com/thisnick/agent-wechat/stargazers",
+      "heat": "841 stars today",
+      "extra": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "summary": "thisnick/agent-wechat/stargazers",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
     },
     {
       "source": "github",
       "title": "Thysrael/Horizon/stargazers",
       "url": "https://github.com/Thysrael/Horizon/stargazers",
-      "heat": "1,579 stars today",
+      "heat": "1,853 stars today",
       "extra": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "summary": "Thysrael/Horizon/stargazers",
-      "fetched_at": "2026-12-28T15:47:11+08:00"
+      "fetched_at": "2026-12-29T15:55:00+08:00"
+    },
+    {
+      "source": "github",
+      "title": "0x0funky/agent-sprite-forge/stargazers",
+      "url": "https://github.com/0x0funky/agent-sprite-forge/stargazers",
+      "heat": "1,492 stars today",
+      "extra": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "summary": "0x0funky/agent-sprite-forge/stargazers",
+      "fetched_at": "2026-12-29T15:55:00+08:00"
     }
   ]
 }
