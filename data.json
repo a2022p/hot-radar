@@ -1,330 +1,366 @@
 {
-  "generated_at": "2027-01-01T15:53:36+08:00",
+  "generated_at": "2027-01-02T15:33:06+08:00",
   "digest": "今天共收录 20 条热点，详情见下方卡片。",
   "items": [
     {
       "source": "v2ex",
-      "title": "之前在钛盘里没做好的同步盘，我们拆出来用 Rust 重做成了独立产品 t.File",
-      "url": "https://www.v2ex.com/t/1269231",
+      "title": "做独立游戏开发，现在到底该怎么办？",
+      "url": "https://www.v2ex.com/t/1269335",
+      "heat": "11 回复",
+      "extra": "游戏开发",
+      "summary": "做独立游戏开发，现在到底该怎么办？",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "有人在用 skydive 了吗？体验感如何？有没有人推荐一下我应该用 gemini 还是 skydive，想要一个能一直帮我盯盘和分析的 ai，准备让 ai 帮我直播",
+      "url": "https://www.v2ex.com/t/1269333",
+      "heat": "11 回复",
+      "extra": "macOS",
+      "summary": "有人在用 skydive 了吗？体验感如何？有没有人推荐一下我应该用 gemini 还是 skydive，想要一个能一直帮我盯盘和分析的 ai，准备让 ai 帮我直播",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
+    },
+    {
+      "source": "v2ex",
+      "title": "我把 11,062 个宋体汉字拆成了 133,685 笔，数据和算法都开源了",
+      "url": "https://www.v2ex.com/t/1269307",
       "heat": "12 回复",
       "extra": "分享创造",
-      "summary": "之前在钛盘里没做好的同步盘，我们拆出来用 Rust 重做成了独立产品 t.File",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "summary": "我把 11,062 个宋体汉字拆成了 133,685 笔，数据和算法都开源了",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "v2ex",
-      "title": "Grok 5 开启测试",
-      "url": "https://www.v2ex.com/t/1269213",
-      "heat": "15 回复",
-      "extra": "程序员",
-      "summary": "Grok 5 开启测试",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "title": "[推广/送额度] 自营 API 中转：1:1 汇率计价，GPT-6.3 Astra 不降智 0.06×，自动定时指纹检测，前 50 位留 ID 送 ¥3",
+      "url": "https://www.v2ex.com/t/1269338",
+      "heat": "14 回复",
+      "extra": "推广",
+      "summary": "[推广/送额度] 自营 API 中转：1:1 汇率计价，GPT-6.3 Astra 不降智 0.06×，自动定时指纹检测，前 50 位留 ID 送 ¥3",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "v2ex",
-      "title": "Hob —— 一个能自己部署的 Grokbot，抄就完了",
-      "url": "https://www.v2ex.com/t/1269104",
-      "heat": "15 回复",
-      "extra": "分享创造",
-      "summary": "Hob —— 一个能自己部署的 Grokbot，抄就完了",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "兄弟们，9 点重置",
-      "url": "https://www.v2ex.com/t/1269197",
+      "title": "想做跑付生意的人别相信 “国内大厂蒸馏”",
+      "url": "https://www.v2ex.com/t/1269386",
       "heat": "16 回复",
-      "extra": "OpenAI",
-      "summary": "兄弟们，9 点重置",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "extra": "Claude",
+      "summary": "想做跑付生意的人别相信 “国内大厂蒸馏”",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "v2ex",
-      "title": "Cherry Studio 好卡啊啊啊啊啊啊啊",
-      "url": "https://www.v2ex.com/t/1269121",
+      "title": "我忽然悟到了，只有“销售”才是永远的岗位",
+      "url": "https://www.v2ex.com/t/1269328",
       "heat": "16 回复",
-      "extra": "吐槽",
-      "summary": "Cherry Studio 好卡啊啊啊啊啊啊啊",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "extra": "分享发现",
+      "summary": "我忽然悟到了，只有“销售”才是永远的岗位",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "v2ex",
-      "title": "年底最后一天,几位同事被裁了",
-      "url": "https://www.v2ex.com/t/1269111",
+      "title": "agy 又重置了，时间紧任务重",
+      "url": "https://www.v2ex.com/t/1269359",
       "heat": "19 回复",
-      "extra": "职场话题",
-      "summary": "年底最后一天,几位同事被裁了",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "extra": "程序员",
+      "summary": "agy 又重置了，时间紧任务重",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "v2ex",
-      "title": "有必要 claude 吗？",
-      "url": "https://www.v2ex.com/t/1269135",
-      "heat": "30 回复",
-      "extra": "OpenAI",
-      "summary": "有必要 claude 吗？",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "title": "京东 app 遇到无限验证码弹窗,如何解决",
+      "url": "https://www.v2ex.com/t/1269361",
+      "heat": "29 回复",
+      "extra": "问与答",
+      "summary": "京东 app 遇到无限验证码弹窗,如何解决",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "v2ex",
-      "title": "昨天看了 2 小时罗胖演讲。还在强调学习",
-      "url": "https://www.v2ex.com/t/1269199",
-      "heat": "31 回复",
-      "extra": "职场话题",
-      "summary": "昨天看了 2 小时罗胖演讲。还在强调学习",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "title": "昨天下班水杯没盖严，漏水导致 Macbook 进水了，今天找师傅到家维修花了 1850，靠谱吗？",
+      "url": "https://www.v2ex.com/t/1269336",
+      "heat": "37 回复",
+      "extra": "MacBook Pro",
+      "summary": "昨天下班水杯没盖严，漏水导致 Macbook 进水了，今天找师傅到家维修花了 1850，靠谱吗？",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "v2ex",
-      "title": "最近招聘有感",
-      "url": "https://www.v2ex.com/t/1269127",
-      "heat": "35 回复",
-      "extra": "职场话题",
-      "summary": "最近招聘有感",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
-    },
-    {
-      "source": "v2ex",
-      "title": "总成为被排挤的人",
-      "url": "https://www.v2ex.com/t/1269151",
-      "heat": "43 回复",
-      "extra": "生活",
-      "summary": "总成为被排挤的人",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "title": "一个自动标注难词的 实时翻译字幕 app，送兑换码",
+      "url": "https://www.v2ex.com/t/1269358",
+      "heat": "41 回复",
+      "extra": "分享创造",
+      "summary": "一个自动标注难词的 实时翻译字幕 app，送兑换码",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Keeping SSH keys off my laptop",
-      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
-      "heat": "80 points",
-      "extra": "23 comments",
-      "summary": "Keeping SSH keys off my laptop",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "heat": "188 points",
+      "extra": "88 comments",
+      "summary": "2026 in LLMs: The year of tools in a loop",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Bliss lies on the other side of boredom",
-      "url": "https://www.henrikkarlsson.xyz/p/boredom",
-      "heat": "82 points",
-      "extra": "6 comments",
-      "summary": "Bliss lies on the other side of boredom",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "heat": "207 points",
+      "extra": "32 comments",
+      "summary": "Detecting speech without AI in just 18 KiB of C",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Humans will walk on the moon again before HS2 is finished",
-      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-      "heat": "84 points",
-      "extra": "103 comments",
-      "summary": "Humans will walk on the moon again before HS2 is finished",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "heat": "215 points",
+      "extra": "70 comments",
+      "summary": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "hackernews",
-      "title": "The $25B Eigenvector (2006) [pdf]",
-      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-      "heat": "87 points",
-      "extra": "31 comments",
-      "summary": "The $25B Eigenvector (2006) [pdf]",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "heat": "219 points",
+      "extra": "62 comments",
+      "summary": "Vim flaw allows Linux, macOS command execution when opening files",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Optimus Gen 3 plays soccer [video]",
-      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-      "heat": "92 points",
-      "extra": "71 comments",
-      "summary": "Optimus Gen 3 plays soccer [video]",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "heat": "222 points",
+      "extra": "101 comments",
+      "summary": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Nice Plaintext Formats",
-      "url": "https://aartaka.me/plaintext-formats.html",
-      "heat": "114 points",
-      "extra": "61 comments",
-      "summary": "Nice Plaintext Formats",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "heat": "238 points",
+      "extra": "134 comments",
+      "summary": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Open Problems in History",
-      "url": "https://historyproblems.com/about",
-      "heat": "151 points",
-      "extra": "45 comments",
-      "summary": "Open Problems in History",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "heat": "293 points",
+      "extra": "106 comments",
+      "summary": "Newer Claude seems more willing to implement user tracking",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Home Assistant, beyond the light switch",
-      "url": "https://dr-knz.net/ha/",
-      "heat": "156 points",
-      "extra": "83 comments",
-      "summary": "Home Assistant, beyond the light switch",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "heat": "357 points",
+      "extra": "220 comments",
+      "summary": "The frustrations of Show HN in the AI age",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "heat": "183 points",
-      "extra": "128 comments",
-      "summary": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "heat": "379 points",
+      "extra": "99 comments",
+      "summary": "Tell HN: Travis CI shutting down by July 2027",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Ask HN: Good alternatives to Claude?",
-      "url": "https://news.ycombinator.com/item?id=51139409",
-      "heat": "303 points",
-      "extra": "179 comments",
-      "summary": "Ask HN: Good alternatives to Claude?",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "heat": "399 points",
+      "extra": "62 comments",
+      "summary": "Stewart Brand has died",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "hackernews",
-      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "url": "https://thelastshelf.org/",
-      "heat": "332 points",
-      "extra": "67 comments",
-      "summary": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "heat": "477 points",
+      "extra": "432 comments",
+      "summary": "Ask HN: What tools are you using to avoid AI lock in?",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "hackernews",
-      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-      "url": "https://news.ycombinator.com/item?id=51139671",
-      "heat": "503 points",
-      "extra": "367 comments",
-      "summary": "Tell HN: Opus 5.5 is aggressively checking licenses",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "heat": "514 points",
+      "extra": "1019 comments",
+      "summary": "Ask HN: What career will you switch to when AI replaces developers?",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "heat": "568 points",
+      "extra": "498 comments",
+      "summary": "What if the bottleneck is software demand, not supply?",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
+    },
+    {
+      "source": "hackernews",
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "heat": "777 points",
+      "extra": "248 comments",
+      "summary": "TRELLIS.3",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "hackernews",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
-      "heat": "795 points",
-      "extra": "192 comments",
+      "heat": "1107 points",
+      "extra": "267 comments",
       "summary": "River-1-Base: 2.66T-parameter open-weight model",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "heat": "853 points",
-      "extra": "602 comments",
-      "summary": "Claude Sift Beacon Evidence",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
-    },
-    {
-      "source": "hackernews",
-      "title": "Grok 5",
-      "url": "https://spacexsi.com/news/grok-5",
-      "heat": "923 points",
-      "extra": "652 comments",
-      "summary": "Grok 5",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "github",
-      "title": "OpenBMB/MiniCPM-o/stargazers",
-      "url": "https://github.com/OpenBMB/MiniCPM-o/stargazers",
-      "heat": "213 stars today",
-      "extra": "See, listen, and speak while thinking and acting.",
-      "summary": "OpenBMB/MiniCPM-o/stargazers",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "title": "DavidHDev/react-bits/stargazers",
+      "url": "https://github.com/DavidHDev/react-bits/stargazers",
+      "heat": "397 stars today",
+      "extra": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "summary": "DavidHDev/react-bits/stargazers",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "github",
-      "title": "physicsdolphin/nv-uefi-unlocker/stargazers",
-      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker/stargazers",
-      "heat": "1,774 stars today",
-      "extra": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-      "summary": "physicsdolphin/nv-uefi-unlocker/stargazers",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
-    },
-    {
-      "source": "github",
-      "title": "bytedance/deer-flow/stargazers",
-      "url": "https://github.com/bytedance/deer-flow/stargazers",
-      "heat": "376 stars today",
-      "extra": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-      "summary": "bytedance/deer-flow/stargazers",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "title": "NVIDIA/SkillEvaluator/stargazers",
+      "url": "https://github.com/NVIDIA/SkillEvaluator/stargazers",
+      "heat": "177 stars today",
+      "extra": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "summary": "NVIDIA/SkillEvaluator/stargazers",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "github",
       "title": "hatchet-dev/hatchet/stargazers",
       "url": "https://github.com/hatchet-dev/hatchet/stargazers",
-      "heat": "35 stars today",
+      "heat": "309 stars today",
       "extra": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
       "summary": "hatchet-dev/hatchet/stargazers",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "github",
-      "title": "shinyobjectz/raea/stargazers",
-      "url": "https://github.com/shinyobjectz/raea/stargazers",
-      "heat": "318 stars today",
-      "extra": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "summary": "shinyobjectz/raea/stargazers",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "title": "huggingface/speech-to-speech/stargazers",
+      "url": "https://github.com/huggingface/speech-to-speech/stargazers",
+      "heat": "195 stars today",
+      "extra": "Build voice agents with open-source models",
+      "summary": "huggingface/speech-to-speech/stargazers",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "github",
-      "title": "firecrawl/firecrawl/stargazers",
-      "url": "https://github.com/firecrawl/firecrawl/stargazers",
-      "heat": "1,189 stars today",
-      "extra": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "summary": "firecrawl/firecrawl/stargazers",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "title": "unslothai/unsloth/stargazers",
+      "url": "https://github.com/unslothai/unsloth/stargazers",
+      "heat": "200 stars today",
+      "extra": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "summary": "unslothai/unsloth/stargazers",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
+    },
+    {
+      "source": "github",
+      "title": "LadybirdBrowser/ladybird/stargazers",
+      "url": "https://github.com/LadybirdBrowser/ladybird/stargazers",
+      "heat": "161 stars today",
+      "extra": "Truly independent web browser",
+      "summary": "LadybirdBrowser/ladybird/stargazers",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
+    },
+    {
+      "source": "github",
+      "title": "google/osv-scanner/stargazers",
+      "url": "https://github.com/google/osv-scanner/stargazers",
+      "heat": "144 stars today",
+      "extra": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "summary": "google/osv-scanner/stargazers",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "github",
       "title": "soxoj/maigret/stargazers",
       "url": "https://github.com/soxoj/maigret/stargazers",
-      "heat": "152 stars today",
+      "heat": "684 stars today",
       "extra": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "summary": "soxoj/maigret/stargazers",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
-    },
-    {
-      "source": "github",
-      "title": "opendatalab/MinerU/stargazers",
-      "url": "https://github.com/opendatalab/MinerU/stargazers",
-      "heat": "968 stars today",
-      "extra": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "summary": "opendatalab/MinerU/stargazers",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "github",
       "title": "KeygraphHQ/shannon/stargazers",
       "url": "https://github.com/KeygraphHQ/shannon/stargazers",
-      "heat": "207 stars today",
+      "heat": "444 stars today",
       "extra": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "summary": "KeygraphHQ/shannon/stargazers",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "fetched_at": "2027-01-02T15:33:04+08:00"
+    },
+    {
+      "source": "github",
+      "title": "OpenBMB/MiniCPM-o/stargazers",
+      "url": "https://github.com/OpenBMB/MiniCPM-o/stargazers",
+      "heat": "362 stars today",
+      "extra": "See, listen, and speak while thinking and acting.",
+      "summary": "OpenBMB/MiniCPM-o/stargazers",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
+    },
+    {
+      "source": "github",
+      "title": "AlexsJones/llmfit/stargazers",
+      "url": "https://github.com/AlexsJones/llmfit/stargazers",
+      "heat": "45 stars today",
+      "extra": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "summary": "AlexsJones/llmfit/stargazers",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
+    },
+    {
+      "source": "github",
+      "title": "t8y2/motty/stargazers",
+      "url": "https://github.com/t8y2/motty/stargazers",
+      "heat": "124 stars today",
+      "extra": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "summary": "t8y2/motty/stargazers",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
+    },
+    {
+      "source": "github",
+      "title": "firecrawl/firecrawl/stargazers",
+      "url": "https://github.com/firecrawl/firecrawl/stargazers",
+      "heat": "909 stars today",
+      "extra": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "summary": "firecrawl/firecrawl/stargazers",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "github",
       "title": "mattpocock/skills/stargazers",
       "url": "https://github.com/mattpocock/skills/stargazers",
-      "heat": "1,489 stars today",
+      "heat": "1,051 stars today",
       "extra": "Skills for Real Engineers. Straight from my .agents directory.",
       "summary": "mattpocock/skills/stargazers",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     },
     {
       "source": "github",
-      "title": "0x0funky/agent-sprite-forge/stargazers",
-      "url": "https://github.com/0x0funky/agent-sprite-forge/stargazers",
-      "heat": "1,260 stars today",
-      "extra": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "summary": "0x0funky/agent-sprite-forge/stargazers",
-      "fetched_at": "2027-01-01T15:53:35+08:00"
+      "title": "physicsdolphin/nv-uefi-unlocker/stargazers",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker/stargazers",
+      "heat": "1,564 stars today",
+      "extra": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "summary": "physicsdolphin/nv-uefi-unlocker/stargazers",
+      "fetched_at": "2027-01-02T15:33:04+08:00"
     }
   ]
 }
